@@ -27,7 +27,7 @@
 | `assets/video/nosferatu-1922-doorway.mp4` | 00:30:54–00:31:23, 29 сек. | Хуттер видит Орлока в дверном проёме. Поставить перед сценой с Белой Лугоши, чтобы показать, как меняется экранный образ вампира. Постер `assets/images/06-orlok-doorway.webp`. |
 | `assets/video/nosferatu-1922-shadow.mp4` | 01:19:43–01:19:54, 11 сек. | Тень Орлока поднимается по лестнице. Можно поставить рядом с трейлером версии 2024 года. Постер `assets/images/07-orlok-shadow.webp`. |
 
-Для интерактивного разбора сцены добавлены четыре стоп-кадра из отрывка с тенью в `assets/images/filmstrip/`. Крупный план заглавия в `assets/images/calmet-title-detail.webp` вырезан из опубликованного выше титульного листа Кальме.
+Пустая лестница в `assets/images/nosferatu-empty-stairs.webp` взята из начала отрывка с тенью и используется для перехода к кадру с Орлоком. Крупный план заглавия в `assets/images/calmet-title-detail.webp` вырезан из опубликованного выше титульного листа Кальме.
 
 В переходе от книги к кино используется `assets/images/11-nosferatu-title.webp` — интертитр из той же архивной копии. В архивном разделе добавлен фотохром аббатства Уитби (`assets/images/09-whitby-abbey.webp`, Библиотека Конгресса, LC-DIG-ppmsc-09080, автор не указан). Рядом с Орлоком — промофотография Белы Лугоши (`assets/images/10-bela-lugosi.webp`, Universal Studios, 1931, фотограф не указан). [Уитби](https://commons.wikimedia.org/wiki/File:Whitby_abbey1.jpg) · [Лугоши](https://commons.wikimedia.org/wiki/File:Bela_Lugosi_as_Dracula,_anonymous_photograph_from_1931,_Universal_Studios.jpg)
 

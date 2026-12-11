@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Как вампир из народных поверий стал героем романов и кино, от Дракулы Брэма Стокера до Орлока Роберта Эггерса.">
+  <meta name="description" content="Вампиры — лонгрид проекта «Монстры в поп-культуре в контексте истории». От народных поверий и романа Брэма Стокера до Орлока Роберта Эггерса.">
   <meta name="theme-color" content="#110d12">
-  <title>Вампиры</title>
+  <title>Вампиры — Монстры в поп-культуре в контексте истории</title>
   <link rel="stylesheet" href="assets/longread.css">
 </head>
 <body>
@@ -16,6 +16,7 @@
         alt="Из спальни через полуоткрытую дверь виден тёмный коридор. На стену ложится тень от перил.">
     </div>
     <div class="cover-title wide">
+      <p class="project-theme">Монстры в поп-культуре в контексте истории</p>
       <h1>Вампиры</h1>
       <p>От народных поверий до Орлока</p>
     </div>
@@ -179,7 +180,7 @@
                   aria-labelledby="shadow-caption">
                   <a href="assets/video/nosferatu-1922-shadow.mp4">Открыть фрагмент с тенью Орлока</a>
                 </video>
-                <img class="shadow-before" src="assets/images/filmstrip/01-stairs.webp" width="640" height="480"
+                <img class="shadow-before" src="assets/images/nosferatu-empty-stairs.webp" width="640" height="480"
                   alt="" aria-hidden="true" loading="lazy">
                 <button type="button" class="film-play" hidden>Смотреть сцену <span>11 сек.</span></button>
               </div>
@@ -191,50 +192,6 @@
               <a class="trailer-action" href="https://www.youtube.com/watch?v=nulvWqYUM8k" target="_blank" rel="noopener">Смотреть трейлер</a>
             </div>
           </div>
-          <details class="filmstrip wide">
-            <summary>Разобрать сцену Мурнау по кадрам</summary>
-            <div class="filmstrip-layout">
-              <figure>
-                <img id="filmstrip-frame" src="assets/images/filmstrip/01-stairs.webp" width="640" height="480"
-                  alt="Пустая лестница и косая линия перил." loading="lazy">
-                <figcaption id="filmstrip-caption" aria-live="polite">Лестница ещё пуста. Перила задают направление, в котором через мгновение двинется тень.</figcaption>
-              </figure>
-              <ol class="filmstrip-choices" id="filmstrip-choices" aria-label="Кадры сцены по порядку">
-                <li>
-                  <a href="assets/images/filmstrip/01-stairs.webp" aria-current="true"
-                    data-alt="Пустая лестница и косая линия перил."
-                    data-caption="Лестница ещё пуста. Перила задают направление, в котором через мгновение двинется тень.">
-                    <img src="assets/images/filmstrip/01-stairs.webp" width="640" height="480" loading="lazy" alt="">
-                    Лестница
-                  </a>
-                </li>
-                <li>
-                  <a href="assets/images/filmstrip/02-shadow.webp"
-                    data-alt="У перил растёт тень фигуры с вытянутыми пальцами."
-                    data-caption="Орлок обозначен только тенью. Пальцы видны на освещённой стене раньше, чем мы различаем всю фигуру.">
-                    <img src="assets/images/filmstrip/02-shadow.webp" width="640" height="480" loading="lazy" alt="">
-                    Тень
-                  </a>
-                </li>
-                <li>
-                  <a href="assets/images/filmstrip/03-ellen.webp"
-                    data-alt="Эллен в белой ночной рубашке стоит возле окна."
-                    data-caption="Мурнау прерывает подъём кадром с Эллен у окна. На несколько мгновений зритель остаётся с ней, пока Орлок приближается.">
-                    <img src="assets/images/filmstrip/03-ellen.webp" width="640" height="480" loading="lazy" alt="">
-                    Эллен
-                  </a>
-                </li>
-                <li>
-                  <a href="assets/images/filmstrip/04-threshold.webp"
-                    data-alt="Тень вытянутой руки Орлока пересекает светлую полосу у лестницы."
-                    data-caption="Камера меняет ракурс. В новой композиции вытянутая рука тени становится заметнее фигуры.">
-                    <img src="assets/images/filmstrip/04-threshold.webp" width="640" height="480" loading="lazy" alt="">
-                    Рука
-                  </a>
-                </li>
-              </ol>
-            </div>
-          </details>
         </div>
         <div class="ending">
           <div class="column">
@@ -337,21 +294,6 @@
         calmetViewer.showModal();
       });
     }
-
-    const frameChoices = document.querySelector("#filmstrip-choices");
-    const filmstripFrame = document.querySelector("#filmstrip-frame");
-    const filmstripCaption = document.querySelector("#filmstrip-caption");
-    frameChoices.addEventListener("click", event => {
-      const choice = event.target.closest("a");
-      if (!choice || !isPlainClick(event)) return;
-      event.preventDefault();
-      if (choice.getAttribute("aria-current") === "true") return;
-      frameChoices.querySelector('[aria-current="true"]').removeAttribute("aria-current");
-      choice.setAttribute("aria-current", "true");
-      filmstripFrame.src = choice.href;
-      filmstripFrame.alt = choice.dataset.alt;
-      filmstripCaption.textContent = choice.dataset.caption;
-    });
 
     const motionPreference = matchMedia("(prefers-reduced-motion: no-preference)");
     const coverArt = document.querySelector(".cover-art");

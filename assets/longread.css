@@ -117,6 +117,12 @@ h1 { font-size: clamp(3.9rem, 15vw, 13rem); line-height: .78; letter-spacing: -.
   margin-top: clamp(18px, 2.7vw, 36px);
   font: clamp(1.02rem, .72rem + 1vw, 1.8rem)/1.2 var(--serif);
 }
+.cover-title .project-theme {
+  max-width: 46ch;
+  margin: 0 0 clamp(16px, 2.5vw, 36px);
+  color: #e6d9d3;
+  font: clamp(1rem, .9rem + .35vw, 1.24rem)/1.35 var(--sans);
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .motion-ready .cover-art img {
@@ -379,7 +385,7 @@ video { width: 100%; aspect-ratio: 4 / 3; background: #080608; }
   font: 600 clamp(1.65rem, 1.2rem + 1.2vw, 2.45rem)/1.17 var(--display);
 }
 .keep-together { white-space: nowrap; }
-.comparison-grid, .filmstrip-layout {
+.comparison-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
   align-items: center;
@@ -399,23 +405,7 @@ video { width: 100%; aspect-ratio: 4 / 3; background: #080608; }
   text-decoration: none;
 }
 .trailer-action:hover { background: var(--bone); color: var(--void); }
-.filmstrip { margin-top: clamp(27px, 5vw, 64px); border-block: 1px solid var(--rule); }
-summary { cursor: pointer; }
-.filmstrip summary {
-  display: block;
-  padding-block: clamp(16px, 2.8vw, 28px);
-  list-style: none;
-  font: 600 clamp(1.45rem, 3vw, 2.4rem)/1.05 var(--display);
-}
-.filmstrip summary::-webkit-details-marker { display: none; }
-.filmstrip summary:hover, .sources summary:hover { text-decoration: underline; text-underline-offset: .16em; }
-.filmstrip-layout { padding-bottom: 24px; align-items: start; }
-.filmstrip-layout figure > img, .filmstrip-choices img { width: 100%; }
-.filmstrip-choices { padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.filmstrip-choices a { display: block; padding-bottom: 6px; border-bottom: 1px solid transparent; font: 1.05rem/1.3 var(--sans); text-decoration: none; }
-.filmstrip-choices a:hover { text-decoration: underline; }
-.filmstrip-choices a[aria-current="true"] { border-color: var(--bone); }
-.filmstrip-choices img { margin-bottom: 7px; }
+.sources summary:hover { text-decoration: underline; text-underline-offset: .16em; }
 
 .ending {
   padding-block: clamp(65px, 12vw, 170px) clamp(72px, 13vw, 186px);
@@ -450,7 +440,7 @@ summary { cursor: pointer; }
   .cover-title { padding-bottom: clamp(42px, 8vh, 72px); }
   h1 { font-size: clamp(3.9rem, 21vw, 8rem); }
   .motion-ready .cover-art::after { inset-inline: 25% -16%; }
-  .opening, .screen-intro, .comparison-grid, .filmstrip-layout { grid-template-columns: minmax(0, 1fr); }
+  .opening, .screen-intro, .comparison-grid { grid-template-columns: minmax(0, 1fr); }
   .cinema-threshold { background: linear-gradient(to bottom, var(--paper) 0 26%, var(--cinema) 26%); }
   .threshold-layout { grid-template-columns: minmax(0, 1fr); }
   .threshold-frame { grid-row: 1; }
