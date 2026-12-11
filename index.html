@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как вампир из народных поверий стал героем романов и кино, от Дракулы Брэма Стокера до Орлока Роберта Эггерса.">
+  <meta name="theme-color" content="#110d12">
+  <title>Вампиры</title>
+  <link rel="stylesheet" href="assets/longread.css">
+</head>
+<body>
+  <header class="cover">
+    <div class="cover-art">
+      <img
+        src="assets/images/01-dark-hallway.webp" width="1672" height="941" fetchpriority="high"
+        alt="Из спальни через полуоткрытую дверь виден тёмный коридор. На стену ложится тень от перил.">
+    </div>
+    <div class="cover-title wide">
+      <h1>Вампиры</h1>
+      <p>От народных поверий до Орлока</p>
+    </div>
+  </header>
+
+  <main>
+    <article aria-label="Вампиры">
+      <div class="opening wide">
+        <div class="opening-text">
+        <p class="lead" data-story>В детстве мы боялись заглядывать под кровать, закрывали глаза во время страшных сцен и подозревали, что в тёмном коридоре кто-то есть. С возрастом одни страхи забываются, другие приобретают новые формы. То, что пугает людей, находит отражение в книгах, фильмах и легендах, а фантазия помогает превратить невидимые угрозы в конкретные образы. Так появляются монстры, которые переживают своих создателей и становятся частью массовой культуры. Они рождаются из легенд, религиозных представлений, исторических потрясений и коллективных тревог. Разберёмся, откуда появились самые известные чудовища поп-культуры и почему их образы продолжают меняться вместе с нами.</p>
+        <div class="audio-control">
+          <button type="button" class="text-button" id="sound-button" hidden>Включить звук коридора</button>
+          <audio id="hallway-audio" src="assets/audio/dark-hallway-ambient.mp3" preload="none"></audio>
+          <div class="audio-state" id="sound-status" role="status"></div>
+          <noscript><a href="assets/audio/dark-hallway-ambient.mp3">Послушать звук коридора</a></noscript>
+        </div>
+        </div>
+        <nav class="timeline" aria-labelledby="timeline-label">
+          <p id="timeline-label">Хронология</p>
+          <ol>
+            <li><a href="#folklore-title"><time datetime="1751">1751</time>Кальме</a></li>
+            <li><a href="#stoker"><time datetime="1897">1897</time>Стокер</a></li>
+            <li><a href="#screen-title"><time datetime="1922">1922</time>Мурнау</a></li>
+            <li><a href="#coppola"><time datetime="1992">1992</time>Коппола</a></li>
+            <li><a href="#romance"><time datetime="2005">2005</time>«Сумерки»</a></li>
+            <li><a href="#return-title"><time datetime="2024">2024</time>Эггерс</a></li>
+          </ol>
+        </nav>
+      </div>
+
+      <section class="chapter archive-chapter" aria-labelledby="folklore-title">
+        <div class="column">
+          <h2 id="folklore-title">От поверья к роману</h2>
+          <div class="folklore">
+            <p data-story>Задолго до того, как граф Дракула стал одним из самых узнаваемых персонажей массовой культуры, вампиры уже существовали в народном воображении. В Восточной Европе верили, что некоторые умершие способны возвращаться из могил, нападать на живых и распространять болезни. Особенно сильны эти поверья были во времена эпидемий, когда необъяснимые смерти и изменения человеческого тела после смерти приписывали вмешательству сверхъестественных сил. В разных регионах существовали свои представления о кровопийцах и способы защиты от них: от религиозных обрядов до осиновых кольев.</p>
+            <figure class="marginal">
+              <img src="assets/images/02-calmet-1751.webp" width="960" height="1719" loading="lazy"
+                alt="Титульный лист французского трактата о духах и вампирах.">
+              <figcaption>
+                Огюстен Кальме. Трактат о духах и вампирах, 1751.
+                <br><a id="open-calmet" href="assets/images/02-calmet-1751.webp">Рассмотреть титульный лист</a>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="prose-gap" id="stoker" data-story>В 1897 году ирландский писатель Брэм Стокер опубликовал роман «Дракула», превратив фольклорного кровопийцу в загадочного аристократа из Трансильвании. При работе над произведением автор обращался к восточноевропейским легендам и историческим сведениям о Валахии. Одной из исторических фигур, с которыми связывают образ Дракулы, стал Влад III Цепеш — правитель XV века, прославившийся своей жестокостью. Впрочем, между историческим правителем и персонажем романа гораздо меньше общего, чем принято считать.</p>
+          <div class="book-pair visual-break">
+            <figure>
+              <img src="assets/images/03-dracula-1897.webp" width="1158" height="1800" loading="lazy"
+                alt="Жёлтая обложка с красным названием Dracula и именем Брэма Стокера.">
+              <figcaption>«Дракула». Первое издание, 1897.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/04-vlad-tepes.webp" width="1486" height="1800" loading="lazy"
+                alt="Влад Цепеш в красной одежде и головном уборе, украшенном жемчугом.">
+              <figcaption>Влад III Цепеш. Посмертный портрет, XVI век.</figcaption>
+            </figure>
+          </div>
+          <figure class="whitby visual-break">
+            <img src="assets/images/09-whitby-abbey.webp" width="1974" height="1450" loading="lazy"
+              alt="Каменные арки аббатства Уитби на фоне светлого неба.">
+            <figcaption>Уитби, Йоркшир. Одно из мест действия романа Стокера.</figcaption>
+          </figure>
+          <p data-story>Однако понять образ вампира Стокера невозможно без обращения к эпохе, в которую он появился. Викторианская Англия переживала серьёзные перемены: женщины боролись за свои права, привычные гендерные роли постепенно менялись, а вопросы сексуальности всё чаще становились предметом общественных дискуссий. Для сторонников традиционного уклада эти изменения были источником тревоги.</p>
+          <figure class="london visual-break">
+            <img src="assets/images/05-victorian-london.webp" width="650" height="550" loading="lazy"
+              alt="Тесные задние дворы викторианского Лондона. Вдали проходит железная дорога.">
+            <figcaption>Гюстав Доре. «Лондон с железной дороги», из книги «Лондон. Паломничество», 1872.</figcaption>
+          </figure>
+          <p data-story>На этом фоне вампиризм у Стокера приобретает выраженный эротический подтекст. Укус вампира становится не просто нападением, но и своеобразным актом соблазнения, нарушением телесных границ, проявлением запретного желания. Героини романа после встречи с Дракулой меняются: их поведение становится более раскрепощённым и перестаёт соответствовать викторианскому идеалу скромной и добродетельной женщины.</p>
+          <p data-story>Дракула воплощал страхи, хорошо знакомые читателям конца XIX века: распространение болезней, разрушение традиционной семьи, сексуальная свобода и вторжение чужой культуры. При этом граф был достаточно обаятелен, чтобы не вызывать немедленного отвращения.</p>
+        </div>
+      </section>
+
+      <section class="chapter cinema" aria-labelledby="screen-title">
+        <div class="cinema-threshold">
+          <div class="threshold-layout wide">
+            <div class="threshold-text">
+              <h2 id="screen-title">Вампир на экране</h2>
+              <div id="threshold-controls" class="threshold-controls" role="group" aria-label="Сравнить книгу и фильм" hidden>
+                <button type="button" aria-controls="threshold-book" aria-pressed="false">Книга <time datetime="1897">1897</time></button>
+                <button type="button" aria-controls="threshold-film" aria-pressed="true">Фильм <time datetime="1922">1922</time></button>
+              </div>
+            </div>
+            <figure class="threshold-frame" id="threshold-film">
+              <img src="assets/images/11-nosferatu-title.webp" width="640" height="480" loading="lazy"
+                alt="Англоязычный титр с названием Nosferatu и именем режиссёра Фридриха Вильгельма Мурнау.">
+              <figcaption>«Носферату», 1922. Титр из версии 1947 года.</figcaption>
+            </figure>
+            <figure class="threshold-frame threshold-book" id="threshold-book" hidden>
+              <img src="assets/images/03-dracula-1897.webp" width="1158" height="1800" loading="lazy"
+                alt="Жёлтая обложка первого издания романа «Дракула» Брэма Стокера.">
+              <figcaption>«Дракула» Брэма Стокера. Первое издание, 1897.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="column">
+          <p data-story>В XX веке кинематограф начал по-своему переосмыслять образ вампира. В фильме «Носферату. Симфония ужаса» Фридриха Вильгельма Мурнау 1922 года появился граф Орлок — худое существо с длинными пальцами, острыми зубами и крысиными чертами лица. Не получив разрешения на экранизацию романа Стокера, создатели изменили имена персонажей и некоторые детали сюжета. Уже в 1931 году на экраны вышел «Дракула» с Белой Лугоши. Перед зрителем предстал совершенно другой вампир: элегантный аристократ с гипнотическим взглядом и безупречными манерами.</p>
+        </div>
+        <div class="screen-duet wide visual-break">
+        <figure class="film-still">
+          <div class="film-stage doorway-stage">
+            <video controls playsinline preload="none" width="640" height="480"
+              poster="assets/images/06-orlok-doorway.webp" src="assets/video/nosferatu-1922-doorway.mp4"
+              aria-labelledby="doorway-caption">
+              <a href="assets/video/nosferatu-1922-doorway.mp4">Открыть фрагмент с Орлоком в дверях</a>
+            </video>
+            <button type="button" class="film-play" hidden>Смотреть сцену <span>29 сек.</span></button>
+          </div>
+          <figcaption id="doorway-caption">Макс Шрек в роли Орлока. «Носферату. Симфония ужаса», Ф. В. Мурнау, 1922. Немой фрагмент, 29 сек.</figcaption>
+        </figure>
+        <a class="lugosi-feature" href="https://www.youtube.com/watch?v=hV5FxM96xc4" target="_blank" rel="noopener">
+          <img src="assets/images/10-bela-lugosi.webp" width="720" height="940" loading="lazy"
+            alt="Бела Лугоши в роли Дракулы. Чёрный плащ, белый жилет и медальон.">
+          <span>
+            <time datetime="1931">1931</time>
+            <strong>Дракула Белы Лугоши</strong>
+            <span class="feature-action">Смотреть сцену</span>
+          </span>
+        </a>
+        </div>
+        <div class="column">
+          <p class="prose-gap" id="coppola" data-story>Со временем режиссёров всё больше интересовала судьба самого кровопийцы. В «Носферату» Вернера Херцога 1979 года бессмертие становится источником одиночества и мучений. Фрэнсис Форд Коппола в своём «Дракуле» 1992 года превращает историю о вампире в трагедию любви. Зрителю предлагают сочувствовать тому, кого ещё недавно полагалось бояться.</p>
+          <details class="screen-links">
+          <summary>Трейлеры Херцога и Копполы</summary>
+          <ul class="watch-links">
+            <li><a href="https://www.youtube.com/watch?v=S1Rachk7ipI">Трейлер «Носферату» Вернера Херцога (1979)</a></li>
+            <li><a href="https://www.youtube.com/watch?v=CjgwUB1CXek">Трейлер «Дракулы» Фрэнсиса Форда Копполы (1992)</a></li>
+          </ul>
+          </details>
+        </div>
+        <div class="romance" id="romance">
+          <div class="romance-image wide">
+            <img src="assets/images/08-curtain.webp" width="1536" height="1024" loading="lazy"
+              alt="Две руки тянутся друг к другу по обе стороны бордовой шторы. Между ними полоска света.">
+          </div>
+          <div class="column">
+          <p data-story>К концу XX и началу XXI века эта тенденция достигает своего пика. В «Дневниках вампира» Лизы Джейн Смит (1991) и «Сумерках» Стефани Майер (2005) кровопийцы становятся героями любовных историй. Они переживают обычные человеческие чувства, испытывают ревность, привязанность и борются с собственными инстинктами. В случае «Сумерек» особенно любопытна связь произведения с религиозными взглядами Майер, принадлежащей к Церкви Иисуса Христа Святых последних дней. В отношениях Эдварда и Беллы заметное место занимают целомудрие, самоконтроль и идея вечной семьи. Иронично, что персонаж, некогда олицетворявший запретные желания, теперь становится примером воздержания.</p>
+          <details class="screen-links">
+          <summary>Экранизации романов</summary>
+          <ul class="watch-links">
+            <li><a href="https://www.youtube.com/watch?v=_j0pa89de9c">Тизер сериала «Дневники вампира» (2009)</a></li>
+            <li><a href="https://www.youtube.com/watch?v=uxjNDE2fMjI">Трейлер фильма «Сумерки» (2008)</a></li>
+          </ul>
+          </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter return-chapter" aria-labelledby="return-title">
+        <div class="screen-intro wide">
+          <h2 id="return-title">Возвращение Орлока</h2>
+          <p data-story>Тем интереснее выглядит возвращение графа Орлока в «Носферату» Роберта Эггерса в 2024 году. После десятилетий романтизации вампир вновь предстаёт болезненным, отталкивающим существом. При этом режиссёр не лишает историю эротического подтекста. Напротив, сексуальное влечение здесь настолько тесно связано с одержимостью и насилием, что отделить желание от принуждения становится практически невозможно.</p>
+        </div>
+        <div class="comparison">
+          <p class="night-entry column" data-story-continuation>Вампиру возвращают то, что он постепенно утратил за десятилетия <span class="keep-together">романтизации, —</span> способность <span class="keep-together">по-настоящему пугать.</span></p>
+          <div class="comparison-grid wide">
+            <figure>
+              <div class="film-stage shadow-stage">
+                <video controls playsinline preload="none" width="640" height="480"
+                  poster="assets/images/07-orlok-shadow.webp" src="assets/video/nosferatu-1922-shadow.mp4"
+                  aria-labelledby="shadow-caption">
+                  <a href="assets/video/nosferatu-1922-shadow.mp4">Открыть фрагмент с тенью Орлока</a>
+                </video>
+                <img class="shadow-before" src="assets/images/filmstrip/01-stairs.webp" width="640" height="480"
+                  alt="" aria-hidden="true" loading="lazy">
+                <button type="button" class="film-play" hidden>Смотреть сцену <span>11 сек.</span></button>
+              </div>
+              <figcaption id="shadow-caption">Тень Орлока поднимается по лестнице. «Носферату. Симфония ужаса», Ф. В. Мурнау, 1922. Немой фрагмент, 11 сек.</figcaption>
+            </figure>
+            <div class="panel">
+              <p class="comparison-dates">2024</p>
+              <p class="comparison-title">«Носферату» Роберта Эггерса</p>
+              <a class="trailer-action" href="https://www.youtube.com/watch?v=nulvWqYUM8k" target="_blank" rel="noopener">Смотреть трейлер</a>
+            </div>
+          </div>
+          <details class="filmstrip wide">
+            <summary>Разобрать сцену Мурнау по кадрам</summary>
+            <div class="filmstrip-layout">
+              <figure>
+                <img id="filmstrip-frame" src="assets/images/filmstrip/01-stairs.webp" width="640" height="480"
+                  alt="Пустая лестница и косая линия перил." loading="lazy">
+                <figcaption id="filmstrip-caption" aria-live="polite">Лестница ещё пуста. Перила задают направление, в котором через мгновение двинется тень.</figcaption>
+              </figure>
+              <ol class="filmstrip-choices" id="filmstrip-choices" aria-label="Кадры сцены по порядку">
+                <li>
+                  <a href="assets/images/filmstrip/01-stairs.webp" aria-current="true"
+                    data-alt="Пустая лестница и косая линия перил."
+                    data-caption="Лестница ещё пуста. Перила задают направление, в котором через мгновение двинется тень.">
+                    <img src="assets/images/filmstrip/01-stairs.webp" width="640" height="480" loading="lazy" alt="">
+                    Лестница
+                  </a>
+                </li>
+                <li>
+                  <a href="assets/images/filmstrip/02-shadow.webp"
+                    data-alt="У перил растёт тень фигуры с вытянутыми пальцами."
+                    data-caption="Орлок обозначен только тенью. Пальцы видны на освещённой стене раньше, чем мы различаем всю фигуру.">
+                    <img src="assets/images/filmstrip/02-shadow.webp" width="640" height="480" loading="lazy" alt="">
+                    Тень
+                  </a>
+                </li>
+                <li>
+                  <a href="assets/images/filmstrip/03-ellen.webp"
+                    data-alt="Эллен в белой ночной рубашке стоит возле окна."
+                    data-caption="Мурнау прерывает подъём кадром с Эллен у окна. На несколько мгновений зритель остаётся с ней, пока Орлок приближается.">
+                    <img src="assets/images/filmstrip/03-ellen.webp" width="640" height="480" loading="lazy" alt="">
+                    Эллен
+                  </a>
+                </li>
+                <li>
+                  <a href="assets/images/filmstrip/04-threshold.webp"
+                    data-alt="Тень вытянутой руки Орлока пересекает светлую полосу у лестницы."
+                    data-caption="Камера меняет ракурс. В новой композиции вытянутая рука тени становится заметнее фигуры.">
+                    <img src="assets/images/filmstrip/04-threshold.webp" width="640" height="480" loading="lazy" alt="">
+                    Рука
+                  </a>
+                </li>
+              </ol>
+            </div>
+          </details>
+        </div>
+        <div class="ending">
+          <div class="column">
+            <p data-story>За более чем столетие вампир успел побывать воплощением смерти, символом запретного желания, чудовищем и романтическим героем. Вместе с ним менялись и общественные представления о любви, сексуальности и человеческой природе. Но за всеми этими превращениями сохранилась одна тревожная черта: способность вампира подчинять себе другого человека, лишая его власти над собственным телом и желаниями. Возможно, именно поэтому вампир до сих пор не исчез из массовой культуры. <span class="questions">Он заставляет нас задаваться вопросом: где заканчивается влечение и начинается опасность? <span class="last-question">И что страшнее — встретить чудовище или обнаружить, что оно нас привлекает?</span></span></p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <dialog class="archive-viewer" id="calmet-viewer" aria-labelledby="calmet-title">
+    <h2 id="calmet-title">Что написано на титульном листе</h2>
+    <img src="assets/images/calmet-title-detail.webp" width="860" height="250" loading="lazy"
+      alt="Французская надпись «Sur les vampires, ou les revenans de Hongrie, de Moravie».">
+    <p>Под словом «вампиры» напечатано <i lang="fr">les revenans</i>, то есть «вернувшиеся мертвецы». Кальме называет Венгрию и Моравию прямо в заглавии. На полном листе внизу указаны Париж и год издания римскими цифрами: M. D. CC. LI., 1751.</p>
+    <nav aria-label="Действия с титульным листом">
+      <a href="assets/images/02-calmet-1751.webp" target="_blank" rel="noopener">Открыть полный лист в новой вкладке</a>
+      <form method="dialog">
+        <button class="text-button" type="submit" autofocus>Закрыть</button>
+      </form>
+    </nav>
+  </dialog>
+
+  <footer class="credits">
+    <details class="sources column">
+      <summary>Фото, иллюстрации и кадры</summary>
+      <ul>
+        <li>Обложка и иллюстрация с руками созданы в ImageGen. Звук коридора синтезирован для лонгрида.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Calmet_-_Trait%C3%A9_sur_les_apparitions_des_esprits,_tome_1,_1751.djvu?page=9">Титульный лист трактата Кальме</a>, BnF / Gallica.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dracula-First-Edition-1897_(cropped).jpg">Обложка «Дракулы»</a>, British Library Board.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Vlad_Tepes_002.jpg">Портрет Влада Цепеша</a>, неизвестный художник, XVI век, собрание замка Амбрас.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Whitby_abbey1.jpg">Фотохром аббатства Уитби</a>, автор не указан, Photochrom Prints Collection, Библиотека Конгресса США (LC-DIG-ppmsc-09080).</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dore_London.jpg">Гравюра Гюстава Доре</a>, Wikimedia Commons.</li>
+        <li><a href="https://editions.covecollective.org/index.php/content/new-woman-0">Карикатура «Новая женщина» из журнала Punch</a>, 1895.</li>
+        <li>Кадры, титр и два фрагмента «Носферату» (1922), Ф. В. Мурнау и Prana Film. <a href="https://commons.wikimedia.org/wiki/File:Nosferatu_(1922,_English_titles_1947).webm">Архивная копия с титрами 1947 года</a>.</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bela_Lugosi_as_Dracula,_anonymous_photograph_from_1931,_Universal_Studios.jpg">Бела Лугоши в роли Дракулы</a>, промофотография Universal Studios, 1931. Фотограф не указан.</li>
+        <li><a href="https://www.focusfeatures.com/video/nosferatu-teaser-trailer">Тизер «Носферату» (2024)</a>, Focus Features.</li>
+        <li>Книжные издания. <a href="https://books.google.com/books/about/Vampire_Diaries_1_The_Awakening.html?id=z5uscQ4kRxgC">«Дневники вампира»</a> и <a href="https://www.littlebrownlibrary.com/titles/stephenie-meyer/twilight/9780316160179/">«Сумерки»</a>.</li>
+        <li><a href="https://www.youtube.com/watch?v=gry3H_28_Zc">Видео об образе вампира в коллекции Музея Виктории и Альберта</a>.</li>
+      </ul>
+    </details>
+  </footer>
+
+  <script>
+    const sound = document.querySelector("#hallway-audio");
+    const soundButton = document.querySelector("#sound-button");
+    const soundStatus = document.querySelector("#sound-status");
+
+    soundButton.hidden = false;
+    function updateSoundButton() {
+      soundButton.textContent = sound.paused || sound.ended
+        ? "Включить звук коридора"
+        : "Остановить звук коридора";
+    }
+
+    sound.addEventListener("play", updateSoundButton);
+    sound.addEventListener("pause", updateSoundButton);
+    sound.addEventListener("ended", updateSoundButton);
+
+    soundButton.addEventListener("click", async () => {
+      soundStatus.textContent = "";
+      if (!sound.paused && !sound.ended) {
+        sound.pause();
+        sound.currentTime = 0;
+        return;
+      }
+      try {
+        await sound.play();
+      } catch (error) {
+        if (error.name !== "AbortError") {
+          soundStatus.textContent = "Не удалось включить звук. Попробуйте ещё раз.";
+        }
+        updateSoundButton();
+      }
+    });
+
+    const thresholdControls = document.querySelector("#threshold-controls");
+    const thresholdChoices = thresholdControls.querySelectorAll("button");
+    thresholdControls.hidden = false;
+    for (const choice of thresholdChoices) {
+      choice.addEventListener("click", () => {
+        for (const option of thresholdChoices) {
+          const isSelected = option === choice;
+          option.setAttribute("aria-pressed", isSelected);
+          document.getElementById(option.getAttribute("aria-controls")).hidden = !isSelected;
+        }
+      });
+    }
+
+    function isPlainClick(event) {
+      return event.button === 0 && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey;
+    }
+
+    const calmetLink = document.querySelector("#open-calmet");
+    const calmetViewer = document.querySelector("#calmet-viewer");
+    if (typeof calmetViewer.showModal === "function") {
+      calmetLink.addEventListener("click", event => {
+        if (!isPlainClick(event)) return;
+        event.preventDefault();
+        calmetViewer.showModal();
+      });
+    }
+
+    const frameChoices = document.querySelector("#filmstrip-choices");
+    const filmstripFrame = document.querySelector("#filmstrip-frame");
+    const filmstripCaption = document.querySelector("#filmstrip-caption");
+    frameChoices.addEventListener("click", event => {
+      const choice = event.target.closest("a");
+      if (!choice || !isPlainClick(event)) return;
+      event.preventDefault();
+      if (choice.getAttribute("aria-current") === "true") return;
+      frameChoices.querySelector('[aria-current="true"]').removeAttribute("aria-current");
+      choice.setAttribute("aria-current", "true");
+      filmstripFrame.src = choice.href;
+      filmstripFrame.alt = choice.dataset.alt;
+      filmstripCaption.textContent = choice.dataset.caption;
+    });
+
+    const motionPreference = matchMedia("(prefers-reduced-motion: no-preference)");
+    const coverArt = document.querySelector(".cover-art");
+    const romanceImage = document.querySelector(".romance-image");
+    const shadowStage = document.querySelector(".shadow-stage");
+    let motionFrame = 0;
+
+    function clampProgress(value) {
+      return Math.max(0, Math.min(1, value));
+    }
+
+    function paintScrollScenes() {
+      motionFrame = 0;
+      if (!motionPreference.matches) return;
+
+      const cover = coverArt.getBoundingClientRect();
+      const curtain = romanceImage.getBoundingClientRect();
+      const stage = shadowStage.getBoundingClientRect();
+      const light = clampProgress(-cover.top / (cover.height * .8));
+      const curtainPass = clampProgress((innerHeight - curtain.top) / (innerHeight + curtain.height));
+      const shadowStart = innerHeight * .9;
+      const shadowTravel = Math.min(innerHeight * .34, stage.height * .85);
+      const shadow = clampProgress((shadowStart - stage.top) / shadowTravel);
+
+      coverArt.style.setProperty("--light-x", `${light * 64}px`);
+      coverArt.style.setProperty("--light-y", `${light * -21}px`);
+      coverArt.style.setProperty("--light-opacity", .76 - light * .28);
+      coverArt.style.setProperty("--camera-shift", `${light * 38}px`);
+      coverArt.style.setProperty("--camera-scale", 1.02 + light * .1);
+      romanceImage.style.setProperty("--curtain-drift", `${(curtainPass - .5) * 28}px`);
+      shadowStage.style.setProperty("--stairs-opacity", 1 - shadow);
+    }
+
+    function scheduleScrollScenes() {
+      if (!motionFrame && motionPreference.matches) {
+        motionFrame = requestAnimationFrame(paintScrollScenes);
+      }
+    }
+
+    function syncMotionPreference() {
+      document.documentElement.classList.toggle("motion-ready", motionPreference.matches);
+      scheduleScrollScenes();
+    }
+
+    // Keep an unobstructed still until the reader chooses to play.
+    document.querySelectorAll(".film-stage").forEach(stage => {
+      const video = stage.querySelector("video");
+      const playButton = stage.querySelector(".film-play");
+
+      function showPlayer() {
+        stage.classList.add("is-interactive");
+        video.controls = true;
+        video.removeAttribute("tabindex");
+        playButton.hidden = true;
+      }
+
+      playButton.hidden = false;
+      stage.classList.add("is-ready");
+      video.controls = false;
+      video.tabIndex = -1;
+      playButton.addEventListener("click", () => {
+        showPlayer();
+        video.focus({ preventScroll: true });
+        video.play().catch(() => { /* The native player remains available for retry. */ });
+      });
+
+      for (const event of ["pointerdown", "focus", "play"]) {
+        video.addEventListener(event, showPlayer, { once: true });
+      }
+    });
+
+    window.addEventListener("scroll", scheduleScrollScenes, { passive: true });
+    window.addEventListener("resize", scheduleScrollScenes);
+    window.addEventListener("pageshow", scheduleScrollScenes);
+    motionPreference.addEventListener("change", syncMotionPreference);
+    syncMotionPreference();
+  </script>
+</body>
+</html>
