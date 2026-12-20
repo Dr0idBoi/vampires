@@ -1170,8 +1170,8 @@ img:where([width]) {
   top: 9%;
 }
 .god {
-  left: 86%;
-  top: 61%;
+  left: 91%;
+  top: 8%;
 }
 .god i {
   background-position: 100% 0;
@@ -1191,13 +1191,13 @@ img:where([width]) {
   background-color: #ccc4ad;
   background-position: 100% 100%;
 }
-#future h2 {
+#atlas dialog h2 {
   font-size: clamp(26px, 7vw, 68px);
 }
-#future p {
+#atlas dialog p {
   margin: 1em auto;
 }
-#future a,
+#atlas dialog a,
 .index p a {
   text-decoration: underline;
 }
@@ -1247,12 +1247,15 @@ img:where([width]) {
     transform: translate(-50%, -83%);
   }
   .dead,
-  .god {
+  .mummy,
+  .bunyip {
     top: 77%;
     transform: translate(-50%, -18%);
   }
-  .god {
-    left: 83%;
+  .god,
+  .bigfoot {
+    top: 0;
+    transform: translate(-50%, -83%);
   }
   #atlas {
     padding-block: 48px;
@@ -1272,7 +1275,7 @@ img:where([width]) {
     font-size: 16px;
     line-height: 1.55;
   }
-  #future {
+  #atlas dialog {
     padding-top: 60px;
   }
 }
@@ -1288,5 +1291,96 @@ img:where([width]) {
   }
   .to-map {
     padding: 14px 0;
+  }
+}
+.bigfoot {
+  left: 10%;
+  top: 8%;
+}
+.mummy {
+  left: 52%;
+  top: 72%;
+}
+.bunyip {
+  left: 79%;
+  top: 85%;
+}
+.pin:is(.bigfoot, .mummy, .bunyip) i {
+  background-image: url(legends.webp);
+  background-size: 300% 100%;
+}
+.pin:is(.bigfoot, .mummy, .bunyip):not(:hover, :focus-visible) i {
+  background-color: #ccc4ad;
+}
+.mummy i {
+  background-position: 50% 0;
+}
+.bunyip i {
+  background-position: 100% 0;
+}
+.land {
+  margin-bottom: 5vw;
+}
+@media (max-width: 999px) {
+  .land {
+    margin: 125px auto 110px;
+  }
+  .bigfoot,
+  .god {
+    top: 0;
+    transform: translate(-50%, -83%);
+  }
+  .mummy,
+  .bunyip {
+    top: 85%;
+  }
+  .frank {
+    left: 37%;
+  }
+  .vamp {
+    left: 65%;
+  }
+  .dead {
+    left: 17%;
+  }
+  .bunyip {
+    left: 86%;
+  }
+}
+@media (max-width: 540px) {
+  .pin {
+    font-size: clamp(12px, 3.55vw, 16px);
+  }
+  .pin small {
+    font-size: 10px;
+  }
+  .pin i {
+    width: clamp(48px, 13vw, 60px);
+  }
+  .land {
+    margin: 94px auto 84px;
+  }
+  .frank {
+    left: 36%;
+  }
+  .vamp {
+    left: 64%;
+  }
+}
+.pin small {
+  background: var(--paper);
+  padding: 0 3px;
+}
+@media (max-width: 999px) {
+  .land {
+    margin-top: 145px;
+  }
+  .land .pin:is(.bigfoot, .god, .frank, .vamp) {
+    transform: translate(-50%, -100%);
+  }
+}
+@media (max-width: 540px) {
+  .land {
+    margin-top: 106px;
   }
 }

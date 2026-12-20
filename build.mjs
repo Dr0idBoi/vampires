@@ -69,16 +69,43 @@ function page(slug, title, desc, body) {
 </body></html>`,
   );
 }
+const legends = [
+  [
+    "bigfoot",
+    "Бигфут",
+    "Орегон",
+    "В лесах Орегона у бигфута есть одна примета, которую замечают даже те, кто его не видел. Это огромные следы. Как отпечаток ноги стал убедительнее портрета?",
+    "https://www.oregonencyclopedia.org/articles/bigfoot_sasquatch_legend/",
+    "Энциклопедия Орегона",
+  ],
+  [
+    "mummy",
+    "Мумия",
+    "Египет",
+    "В «Мумии» 1932 года Борис Карлофф сыграл древнеегипетского жреца Имхотепа. Почему в кино открытие гробницы так часто оборачивается расплатой за любопытство?",
+    "https://www.universalpicturesathome.com/movies/the-mummy-1932",
+    "Universal Pictures",
+  ],
+  [
+    "bunyip",
+    "Буньип",
+    "Австралия",
+    "В преданиях коренных народов Австралии буньип обитает в воде. Его описывают по-разному. Что пугает сильнее всего в чудовище, которое почти никто не может разглядеть?",
+    "https://museum-publications.australian.museum/media/dd/Uploads/Documents/28579/AMS368_V5-6_lowres.82888f6.pdf#page=29",
+    "Австралийский музей",
+  ],
+];
 const atlas = `<section id="atlas" aria-labelledby="map-title">
 <h2 id="map-title">Карта монстров</h2>
-<p>Выберите силуэт, чтобы открыть историю.</p>
+<p>Красные силуэты открывают главы, серые — анонсы.</p>
 <div class="land">
-<svg viewBox="0 0 360 150" aria-hidden="true"><path d="M108 66L80 95 M186 39L141 18 M205 39L226 15 M320 49L310 91" stroke="currentColor" stroke-width=".6"/><g fill="#c22b1e"><circle cx="108" cy="66" r="2"/><circle cx="186" cy="39" r="2"/><circle cx="205" cy="39" r="2"/><circle cx="320" cy="49" r="2"/></g></svg>
+<svg viewBox="0 0 360 150" aria-hidden="true"><path d="M108 66L80 95 M186 39L141 18 M205 39L226 15 M320 49L327 12 M58 41L36 12 M211 58L187 107 M324 120L287 127" stroke="currentColor" stroke-width=".6"/><g fill="#c22b1e"><circle cx="108" cy="66" r="2"/><circle cx="186" cy="39" r="2"/><circle cx="205" cy="39" r="2"/><circle cx="320" cy="49" r="2"/><circle cx="58" cy="41" r="2"/><circle cx="211" cy="58" r="2"/><circle cx="324" cy="120" r="2"/></g></svg>
 <a class="pin vamp" href="${base}vampires/"><i></i>Вампиры<small>Трансильвания</small></a>
 <a class="pin god" href="${base}godzilla/"><i></i>Годзилла<small>Токио</small></a>
 <a class="pin dead" href="${base}zombies/"><i></i>Зомби<small>Гаити</small></a>
 <button class="pin frank" data-open="future"><i></i>Франкенштейн<small>Женева</small></button>
-</div>
+${legends.map(([id, name, region]) => `<button class="pin ${id}" data-open="${id}"><i></i>${name}<small>${region}</small></button>`).join("")}</div>
+${legends.map(([id, name, , text, url, source]) => `<dialog id="${id}" aria-label="${name}"><button class="close" aria-label="Закрыть">×</button><h2>${name}</h2><p>Глава в разработке</p><p>${text}</p><a href="${url}">${source} ↗</a></dialog>`).join("")}
 <dialog id="future" aria-label="Франкенштейн"><button class="close" aria-label="Закрыть">×</button><h2>Франкенштейн</h2><p>Глава в разработке</p><p>Летом 1816 года на берегу Женевского озера Мэри Шелли придумала историю учёного, который сумел оживить своё создание.</p><a href="https://www.unige.ch/formcont/promotions/geneve-interrogations/frankenstein-genevois">Женевский университет ↗</a></dialog>
 </section>`;
 const desc =
@@ -174,7 +201,7 @@ page(
   "Источники",
   "Библиография, фильмография, авторство и права на материалы спецпроекта «Анатомия страха».",
   `<div class="index"><h1>Источники</h1>
-<p>В основе проекта лежат авторские тексты «Вампиры» и «Годзилла», предоставленные для этой публикации. Вступление взято из первого материала. Редактура, глава «Зомби» и подбор иллюстраций выполнены с помощью ИИ. Портрет вампира и силуэты на карте созданы с помощью OpenAI ImageGen в 2026 году. Силуэты основаны на кадрах с Орлоком, Годзиллой и мертвецами Ромеро. Контуры суши взяты из открытого набора <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth</a>.</p>
+<p>В основе проекта лежат авторские тексты «Вампиры» и «Годзилла», предоставленные для этой публикации. Вступление взято из первого материала. Редактура, глава «Зомби» и подбор иллюстраций выполнены с помощью ИИ. Портрет вампира и силуэты на карте созданы с помощью OpenAI ImageGen в 2026 году. Силуэты трёх опубликованных глав основаны на кадрах с Орлоком, Годзиллой и мертвецами Ромеро. Контуры суши взяты из открытого набора <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth</a>.</p>
 <nav>${stories.map((s) => `<a href="#${s.slug}">${s.name}</a>`).join("")}</nav>
 <p>Ссылки на Wikimedia Commons ведут к описаниям оригиналов и сведениям о правах. Статус общественного достояния указан по данным архива для США и может отличаться в других странах. Изображения уменьшены, переведены в WebP и местами кадрированы. Для материалов Creative Commons сохранены исходные лицензии. Видео смонтированы без звука.</p>
 ${bibliography}<h3>Официальные трейлеры на YouTube</h3><ul>${Object.values(
