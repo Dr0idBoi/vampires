@@ -46,7 +46,9 @@ const image = (k, alt = "", fast = false) =>
 const links = stories
   .map((s) => `<a href="${base + s.slug}/">${s.name}${arrow}</a>`)
   .join("");
-const project = "Анатомия страха";
+const shortTitle = "Монстр на экране";
+const subtitle = "как поп-культура показывает наши страхи";
+const project = shortTitle + ": " + subtitle;
 const intro = typeset(load("intro"));
 const number = (i) => String(i + 1).padStart(2, "0");
 function page(slug, title, desc, body) {
@@ -60,10 +62,10 @@ function page(slug, title, desc, body) {
 <title>${title}${home ? "" : " — " + project}</title><meta name="description" content="${desc}">
 <link rel="icon" href="${base}eye.svg"><link rel="preload" as="font" href="${base}fonts/oswald-cyrillic-700-normal.woff2" crossorigin>
 <link rel="stylesheet" href="${base}fonts.css"><link rel="stylesheet" href="${base}style.css"><script defer src="${base}main.js"></script></head>
-<body class="${slug || "home"}"><header><a class="brand" href="${base}" aria-label="Анатомия страха, главная"><img src="${base}eye.svg" width="56" height="38" alt=""><span>${home ? "Мультимедийный<br>спецпроект" : project}</span></a>
+<body class="${slug || "home"}"><header><a class="brand" href="${base}" aria-label="${shortTitle}, главная"><img src="${base}eye.svg" width="56" height="38" alt=""><span>${home ? "Мультимедийный<br>спецпроект" : shortTitle}</span></a>
 <nav>${home ? '<button data-open="about">О проекте</button>' : '<button data-open="menu"><i></i>Главы</button>'}<a href="${sources}">Источники${arrow}</a></nav></header>
 <main>${body}</main>
-<dialog id="about" aria-label="О проекте"><button class="close" aria-label="Закрыть">×</button><h2>О проекте</h2><p>«Анатомия страха» — мультимедийный журналистский проект о монстрах массовой культуры. На примере вампиров, Годзиллы и зомби мы исследуем, как исторические события и общественные тревоги меняли образы чудовищ в фольклоре, литературе и кино.</p><p>В каждой главе авторский текст сопровождают архивные фотографии, иллюстрации и фрагменты фильмов.</p><nav>${links}</nav></dialog>
+<dialog id="about" aria-label="О проекте"><button class="close" aria-label="Закрыть">×</button><h2>О проекте</h2><p>«${project}» — мультимедийный журналистский проект о монстрах массовой культуры. На примере вампиров, Годзиллы и зомби мы исследуем, как исторические события и общественные тревоги меняли образы чудовищ в фольклоре, литературе и кино.</p><p>В каждой главе авторский текст сопровождают архивные фотографии, иллюстрации и фрагменты фильмов.</p><nav>${links}</nav></dialog>
 <dialog id="zoom"><button class="close" aria-label="Закрыть">×</button></dialog>
 <dialog id="menu" aria-label="Главы"><button class="close" aria-label="Закрыть">×</button><nav>${links}<a href="${base}">На главную</a></nav></dialog>
 </body></html>`,
@@ -87,19 +89,19 @@ const legends = [
     "Universal Pictures",
   ],
   [
-    "bunyip",
-    "Буньип",
-    "Австралия",
-    "В преданиях коренных народов Австралии буньип обитает в воде. Его описывают по-разному. Что пугает сильнее всего в чудовище, которое почти никто не может разглядеть?",
-    "https://museum-publications.australian.museum/media/dd/Uploads/Documents/28579/AMS368_V5-6_lowres.82888f6.pdf#page=29",
-    "Австралийский музей",
+    "kong",
+    "Кинг-Конг",
+    "Нью-Йорк",
+    "В финале фильма 1933 года Кинг-Конг взбирается на Эмпайр-стейт-билдинг. Почему в этот момент мы начинаем переживать за чудовище, которое ещё недавно наводило ужас на весь город?",
+    "https://www.esbnyc.com/about/history",
+    "История Эмпайр-стейт-билдинг",
   ],
 ];
 const atlas = `<section id="atlas" aria-labelledby="map-title">
 <h2 id="map-title">Карта монстров</h2>
 <p>Красные силуэты открывают главы, серые — анонсы.</p>
 <div class="land">
-<svg viewBox="0 0 360 150" aria-hidden="true"><path d="M108 66L80 95 M186 39L141 18 M205 39L226 15 M320 49L327 12 M58 41L36 12 M211 58L187 107 M324 120L287 127" stroke="currentColor" stroke-width=".6"/><g fill="#c22b1e"><circle cx="108" cy="66" r="2"/><circle cx="186" cy="39" r="2"/><circle cx="205" cy="39" r="2"/><circle cx="320" cy="49" r="2"/><circle cx="58" cy="41" r="2"/><circle cx="211" cy="58" r="2"/><circle cx="324" cy="120" r="2"/></g></svg>
+<svg viewBox="0 0 360 150" aria-hidden="true"><g stroke="currentColor" stroke-width=".6"><path class="desktop-lines" d="M108 66L80 95 M186 39L141 18 M205 39L226 15 M320 49L327 12 M58 41L36 12 M211 58L223 108 M106 44L141 95"/><path class="mobile-lines" d="M108 66L61 126 M186 39L130 0 M205 39L230 0 M320 49L328 0 M58 41L36 0 M211 58L274 137 M106 44L173 137"/></g><g fill="#c22b1e"><circle cx="108" cy="66" r="2"/><circle cx="186" cy="39" r="2"/><circle cx="205" cy="39" r="2"/><circle cx="320" cy="49" r="2"/><circle cx="58" cy="41" r="2"/><circle cx="211" cy="58" r="2"/><circle cx="106" cy="44" r="2"/></g></svg>
 <a class="pin vamp" href="${base}vampires/"><i></i>Вампиры<small>Трансильвания</small></a>
 <a class="pin god" href="${base}godzilla/"><i></i>Годзилла<small>Токио</small></a>
 <a class="pin dead" href="${base}zombies/"><i></i>Зомби<small>Гаити</small></a>
@@ -114,7 +116,7 @@ page(
   "",
   project,
   desc,
-  `<div class="jacket"><div class="bill"><div class="portrait">${image("cover", "Иллюстрация. Вампир на фоне красной луны", true)}</div><div class="headline"><h1>Анатомия<br>страха</h1><p class="lead">${intro}</p><a class="to-map" href="#atlas">Карта монстров ↓</a></div></div>
+  `<div class="jacket"><div class="bill"><div class="portrait">${image("cover", "Иллюстрация. Вампир на фоне красной луны", true)}</div><div class="headline"><h1>Монстр <br>на экране: <span>${typeset(subtitle)}</span></h1><p class="lead">${intro}</p><a class="to-map" href="#atlas">Карта монстров ↓</a></div></div>
 </div>
 ${atlas}
 <nav class="contents" aria-label="Выберите главу">${stories.map((s, i) => `<a href="${base + s.slug}/">${image(s.thumb, "", true)}<small>${number(i)}</small><b>${s.name}</b>${arrow}</a>`).join("")}</nav>`,
@@ -199,9 +201,9 @@ const bibliography = stories
 page(
   "sources",
   "Источники",
-  "Библиография, фильмография, авторство и права на материалы спецпроекта «Анатомия страха».",
+  "Библиография, фильмография, авторство и права на материалы спецпроекта «Монстр на экране: как поп-культура показывает наши страхи».",
   `<div class="index"><h1>Источники</h1>
-<p>В основе проекта лежат авторские тексты «Вампиры» и «Годзилла», предоставленные для этой публикации. Вступление взято из первого материала. Редактура, глава «Зомби» и подбор иллюстраций выполнены с помощью ИИ. Портрет вампира и силуэты на карте созданы с помощью OpenAI ImageGen в 2026 году. Силуэты трёх опубликованных глав основаны на кадрах с Орлоком, Годзиллой и мертвецами Ромеро. Контуры суши взяты из открытого набора <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth</a>.</p>
+<p>В основе проекта лежат авторские тексты «Вампиры» и «Годзилла», предоставленные для этой публикации. Вступление взято из первого материала. Редактура, глава «Зомби» и подбор иллюстраций выполнены с помощью ИИ. Портрет вампира и шесть силуэтов на карте созданы с помощью OpenAI ImageGen в 2026 году. Силуэты трёх опубликованных глав основаны на кадрах с Орлоком, Годзиллой и мертвецами Ромеро. Значок Кинг-Конга — <a href="https://github.com/hfg-gmuend/openmoji/blob/master/color/svg/1F98D.svg">Gorilla, OpenMoji</a>, показан как силуэт по лицензии <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Контуры суши взяты из открытого набора <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth</a>.</p>
 <nav>${stories.map((s) => `<a href="#${s.slug}">${s.name}</a>`).join("")}</nav>
 <p>Ссылки на Wikimedia Commons ведут к описаниям оригиналов и сведениям о правах. Статус общественного достояния указан по данным архива для США и может отличаться в других странах. Изображения уменьшены, переведены в WebP и местами кадрированы. Для материалов Creative Commons сохранены исходные лицензии. Видео смонтированы без звука.</p>
 ${bibliography}<h3>Официальные трейлеры на YouTube</h3><ul>${Object.values(
