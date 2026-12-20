@@ -3,50 +3,76 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Вампиры — лонгрид проекта «Монстры в поп-культуре в контексте истории». От народных поверий и романа Брэма Стокера до Орлока Роберта Эггерса.">
+  <meta name="description" content="Мультимедийный лонгрид о вампирах, Годзилле и зомби. Как человечество создавало чудовищ и почему они менялись вместе с нами.">
   <meta name="theme-color" content="#110d12">
-  <title>Монстры в поп-культуре — Вампиры</title>
+  <title>Анатомия страха</title>
   <link rel="stylesheet" href="assets/longread.css">
+  <link rel="stylesheet" href="assets/exhibition.css?v=3">
+  <link rel="icon" href="data:,">
+  <script defer src="assets/exhibition.js?v=3"></script>
 </head>
 <body>
-  <header class="cover">
-    <div class="cover-art">
-      <img
-        src="assets/images/01-dark-hallway.webp" width="1672" height="941" fetchpriority="high"
-        alt="Из спальни через полуоткрытую дверь виден тёмный коридор. На стену ложится тень от перил.">
-    </div>
-    <div class="cover-title wide">
-      <h1>Монстры <span>в поп-культуре</span></h1>
+  <a class="skip-story" href="#intro">Перейти к тексту</a>
+  <div class="masthead">
+    <a class="wordmark" href="#top">Анатомия страха</a>
+    <nav aria-label="Главы">
+      <a href="#vampires-title">Вампиры</a><a href="#godzilla">Годзилла</a><a href="#zombies">Зомби</a>
+      <a href="#chronology">Хронология</a><a href="#sources">Источники</a>
+    </nav>
+    <details class="mobile-contents">
+      <summary>Оглавление</summary>
+      <nav aria-label="Главы">
+        <a href="#intro">Введение</a><a href="#vampires-title">Вампиры</a><a href="#godzilla">Годзилла</a>
+        <a href="#zombies">Зомби</a><a href="#chronology">Хронология</a><a href="#sources">Источники</a>
+      </nav>
+    </details>
+    <progress max="1" value="0" aria-label="Прогресс чтения" hidden></progress>
+  </div>
+  <header class="exhibit-cover" id="top" data-scene>
+    <figure class="cover-montage">
+      <div class="cover-contact" data-drift aria-hidden="true">
+        <img class="cover-frame cover-frame-vampire" src="assets/images/07-orlok-shadow.webp" width="640" height="480" alt="" fetchpriority="high">
+        <img class="cover-frame cover-frame-city" src="assets/images/ginza-1952.webp" width="1600" height="1060" alt="">
+        <img class="cover-frame cover-frame-crowd" src="assets/images/romero-crowd-1968.webp" width="1440" height="1035" alt="">
+      </div>
+      <figcaption><a href="#archive-montage">Мурнау, 1922 / Токио, 1952 / Ромеро, 1968</a></figcaption>
+    </figure>
+    <div class="cover-copy">
+      <h1>Анатомия <span>страха</span></h1>
+      <p>Как человечество создавало чудовищ и почему они менялись вместе с нами.</p>
+      <a class="read-entry" href="#intro">Читать <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
   <main>
-    <article aria-labelledby="vampires-title">
-      <div class="opening wide">
-        <div class="opening-text">
-        <p class="lead" data-story>В детстве мы боялись заглядывать под кровать, закрывали глаза во время страшных сцен и подозревали, что в тёмном коридоре кто-то есть. С возрастом одни страхи забываются, другие приобретают новые формы. То, что пугает людей, находит отражение в книгах, фильмах и легендах, а фантазия помогает превратить невидимые угрозы в конкретные образы. Так появляются монстры, которые переживают своих создателей и становятся частью массовой культуры. Они рождаются из легенд, религиозных представлений, исторических потрясений и коллективных тревог. Разберёмся, откуда появились самые известные чудовища поп-культуры и почему их образы продолжают меняться вместе с нами.</p>
-        <div class="audio-control">
-          <button type="button" class="text-button" id="sound-button" hidden>Включить звук коридора</button>
-          <audio id="hallway-audio" src="assets/audio/dark-hallway-ambient.mp3" preload="none"></audio>
-          <div class="audio-state" id="sound-status" role="status"></div>
-          <noscript><a href="assets/audio/dark-hallway-ambient.mp3">Послушать звук коридора</a></noscript>
+    <section class="editorial-entry" aria-labelledby="intro">
+      <div class="entry-grid">
+        <div>
+          <h2 id="intro">Почему мы создаём монстров</h2>
+          <p class="lead" data-story>В детстве мы боялись заглядывать под кровать, закрывали глаза во время страшных сцен и подозревали, что в тёмном коридоре кто-то есть. Монстры никогда не существовали в культурном вакууме. Они рождались из легенд, религиозных представлений, исторических потрясений и коллективных тревог. Разберёмся, откуда появились самые известные чудовища поп-культуры и почему их образы продолжают меняться вместе с нами.</p>
         </div>
+        <div>
+          <figure>
+            <img src="assets/images/06-orlok-doorway.webp" width="640" height="480" loading="lazy" alt="Орлок стоит в освещённом дверном проёме">
+            <figcaption>Макс Шрек в «Носферату» Ф. В. Мурнау, 1922.</figcaption>
+          </figure>
+          <div class="audio-control sound-area">
+            <button type="button" class="text-button" id="sound-button" hidden>Включить звук коридора</button>
+            <audio id="hallway-audio" src="assets/audio/dark-hallway-ambient.mp3" preload="none"></audio>
+            <div class="audio-state" id="sound-status" role="status"></div>
+            <noscript><a href="assets/audio/dark-hallway-ambient.mp3">Послушать звук коридора</a></noscript>
+          </div>
         </div>
-        <nav class="timeline" aria-labelledby="timeline-label">
-          <p id="timeline-label">Хронология</p>
-          <ol>
-            <li><a href="#folklore-title"><time datetime="1751">1751</time>Кальме</a></li>
-            <li><a href="#stoker"><time datetime="1897">1897</time>Стокер</a></li>
-            <li><a href="#screen-title"><time datetime="1922">1922</time>Мурнау</a></li>
-            <li><a href="#coppola"><time datetime="1992">1992</time>Коппола</a></li>
-            <li><a href="#romance"><time datetime="2005">2005</time>«Сумерки»</a></li>
-            <li><a href="#return-title"><time datetime="2024">2024</time>Эггерс</a></li>
-          </ol>
-        </nav>
       </div>
-
+    </section>
+    <article aria-labelledby="vampires-title">
+      <header class="chapter-plate vampire-plate" data-scene>
+        <img src="assets/images/07-orlok-shadow.webp" width="640" height="480" loading="lazy" alt="" data-drift>
+        <h2 id="vampires-title">Вампиры</h2>
+        <p>От фольклорного упыря до романтического героя</p>
+        <p class="plate-credit">«Носферату. Симфония ужаса», Ф. В. Мурнау, 1922</p>
+      </header>
       <section class="chapter archive-chapter" aria-labelledby="folklore-title">
-        <h2 class="vampires-title wide" id="vampires-title">Вампиры</h2>
         <div class="column">
           <h3 id="folklore-title">От поверья к роману</h3>
           <div class="folklore">
@@ -74,13 +100,13 @@
             </figure>
           </div>
           <figure class="whitby visual-break">
-            <img src="assets/images/09-whitby-abbey.webp" width="1974" height="1450" loading="lazy"
+            <img data-photo-reveal src="assets/images/09-whitby-abbey.webp" width="1974" height="1450" loading="lazy"
               alt="Каменные арки аббатства Уитби на фоне светлого неба.">
             <figcaption>Уитби, Йоркшир. Одно из мест действия романа Стокера.</figcaption>
           </figure>
           <p data-story>Однако понять образ вампира Стокера невозможно без обращения к эпохе, в которую он появился. Викторианская Англия переживала серьёзные перемены: женщины боролись за свои права, привычные гендерные роли постепенно менялись, а вопросы сексуальности всё чаще становились предметом общественных дискуссий. Для сторонников традиционного уклада эти изменения были источником тревоги.</p>
           <figure class="london visual-break">
-            <img src="assets/images/05-victorian-london.webp" width="650" height="550" loading="lazy"
+            <img data-photo-reveal src="assets/images/05-victorian-london.webp" width="650" height="550" loading="lazy"
               alt="Тесные задние дворы викторианского Лондона. Вдали проходит железная дорога.">
             <figcaption>Гюстав Доре. «Лондон с железной дороги», из книги «Лондон. Паломничество», 1872.</figcaption>
           </figure>
@@ -192,6 +218,73 @@
             </div>
           </div>
         </div>
+        <section class="feature vampire-feature" aria-labelledby="vampire-evolution">
+          <div class="feature-inner">
+            <h3 id="vampire-evolution">Семь лиц вампира</h3>
+<div class="panelled" data-editions aria-label="Семь лиц вампира">
+  <ol class="edition-list">
+    <li><a href="#v-ed-0">1897</a></li>
+    <li><a href="#v-ed-1">1922</a></li>
+    <li><a href="#v-ed-2">1931</a></li>
+    <li><a href="#v-ed-3">1979</a></li>
+    <li><a href="#v-ed-4">1992</a></li>
+    <li><a href="#v-ed-5">2008</a></li>
+    <li><a href="#v-ed-6">2024</a></li>
+  </ol>
+  <section class="edition edition-spread" id="v-ed-0">
+      <figure><img class="is-print" src="assets/images/03-dracula-1897.webp" width="1158" height="1800" alt="Обложка «Дракулы» с красным заглавием" loading="lazy"><figcaption>Обложка первого издания романа Брэма Стокера, 1897.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1897</p><h4>«Дракула»</h4><p>Стокер придаёт фольклорному кровопийце облик аристократа. Чужак умеет входить в дома и в общество, которое его боится.</p></div>
+    </section>
+  <section class="edition edition-spread" id="v-ed-1">
+      <figure><img src="assets/images/06-orlok-doorway.webp" width="640" height="480" alt="Орлок стоит в тёмном дверном проёме" loading="lazy"><figcaption>Макс Шрек в кадре фильма Ф. В. Мурнау, 1922.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1922</p><h4>«Носферату. Симфония ужаса»</h4><p>Худое лицо, когти и жёсткий силуэт Орлока у Мурнау сближают его с ночным животным. Его прибытие в город сопровождает мор.</p></div>
+    </section>
+  <section class="edition edition-spread" id="v-ed-2">
+      <figure><img src="assets/images/10-bela-lugosi.webp" width="720" height="940" alt="Бела Лугоши во фраке" loading="lazy"><figcaption>Промофотография Белы Лугоши, Universal Studios, 1931.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1931</p><h4>«Дракула»</h4><p>Бела Лугоши превращает манеры, голос и вечерний костюм в часть экранного образа. Вампиру больше не нужно выглядеть чудовищем, чтобы вызвать тревогу.</p></div>
+    </section>
+  <section class="edition edition-spread" id="v-ed-3">
+      <figure><img src="assets/images/delft.webp" width="1400" height="1050" alt="Исторический дом на улице Ауде-Делфт" loading="lazy"><figcaption>Делфт, где снимал Херцог. Фото Michiel1972, 2010. <a href="https://www.bfi.org.uk/sight-and-sound/features/adventures-set-werner-herzogs-nosferatu">Репортаж со съёмок</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1979</p><h4>«Носферату — призрак ночи»</h4><p>У Вернера Херцога Орлок наследует облик персонажа Мурнау. Бессмертие оборачивается одиночеством, и зритель может увидеть в чудовище страдающее существо.</p></div>
+    </section>
+  <section class="edition edition-spread" id="v-ed-4">
+      <figure><img src="assets/images/bran-castle.webp" width="1400" height="1050" alt="Замок Бран над лесистым склоном" loading="lazy"><figcaption>Замок Бран в Трансильвании, фото Кристиана Бортеша, 2007. <a href="https://www.youtube.com/watch?v=CjgwUB1CXek">Трейлер фильма Копполы</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1992</p><h4>«Дракула» Копполы</h4><p>История утраты и любви даёт герою прошлое и мотив. Костюм становится частью этого превращения: князь в доспехах и лондонский щёголь принадлежат одной истории.</p></div>
+    </section>
+  <section class="edition edition-spread" id="v-ed-5">
+      <figure><img src="assets/images/hoh-forest.webp" width="1400" height="933" alt="Мшистые стволы и папоротники в лесу Хо" loading="lazy"><figcaption>Лес Хо на полуострове Олимпик, штат Вашингтон. Фото stevehfung, 2019. <a href="https://www.youtube.com/watch?v=uxjNDE2fMjI">Трейлер фильма</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">2008</p><h4>«Сумерки»</h4><p>Эдвард Каллен входит в мир школьного романа. Его самоконтроль позволяет истории удерживать рядом угрозу и влечение.</p></div>
+    </section>
+  <section class="edition edition-spread" id="v-ed-6">
+      <figure><img src="assets/images/pernstejn.webp" width="960" height="720" alt="Каменная крепость Пернштейн в Чехии" loading="lazy"><figcaption>Пернштейн, одна из локаций «Носферату» Эггерса. Фото Андрея Романенко, 2018. <a href="https://filmcommission.gov.cz/en/film/nosferatu/">Локации фильма</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">2024</p><h4>«Носферату» Эггерса</h4><p>Тяжёлая одежда, усы и разлагающееся лицо Орлока отсылают к образу давно умершего вельможи. Фильм снова придаёт фольклорному ужасу телесность.</p></div>
+    </section>
+</div>
+          </div>
+        </section>
+        <section class="feature vampire-feature" aria-labelledby="vampire-anatomy">
+          <div class="feature-inner">
+            <h3 id="vampire-anatomy">Анатомия вампира</h3>
+            <div class="anatomy-spread">
+              <figure>
+                <div class="anatomy-portrait">
+                    <img src="assets/images/10-bela-lugosi.webp" width="720" height="940" loading="lazy" alt="Студийный портрет Белы Лугоши в роли Дракулы">
+                  <a href="#trait-gaze" aria-label="1. Взгляд" style="--x:53%;--y:26%">1</a>
+                  <a href="#trait-skin" aria-label="2. Бледная кожа" style="--x:39%;--y:34%">2</a>
+                  <a href="#trait-teeth" aria-label="3. Клыки" style="--x:53%;--y:48%">3</a>
+                  <a href="#trait-dress" aria-label="4. Одежда" style="--x:66%;--y:74%">4</a>
+                </div>
+                <figcaption>Бела Лугоши в роли Дракулы. Universal Studios, 1931.</figcaption>
+              </figure>
+              <div>
+                <details id="trait-gaze" open><summary>1. Взгляд</summary><p>Гипнотический взгляд можно прочитать как знак власти. Собеседник перестаёт решать, куда смотреть и можно ли ему уйти.</p></details>
+                <details id="trait-skin"><summary>2. Бледная кожа</summary><p>Отсутствие румянца сближает вампира с мёртвым телом. В истории, где он живёт среди людей, это ещё и повод подозревать, что с ним что-то случилось.</p></details>
+                <details id="trait-teeth"><summary>3. Клыки</summary><p>В поздних экранных образах видимые клыки превращают приближение к шее в угрозу. Укус пересекает границу между близостью и насилием.</p></details>
+                <details id="trait-dress"><summary>4. Одежда</summary><p>Вечерний костюм Лугоши делает чудовище светским гостем. Этот облик помогает объяснить, почему вампиру могут открыть дверь.</p></details>
+              </div>
+            </div>
+          </div>
+        </section>
         <div class="ending">
           <div class="column">
             <p data-story>За более чем столетие вампир успел побывать воплощением смерти, символом запретного желания, чудовищем и романтическим героем. Вместе с ним менялись и общественные представления о любви, сексуальности и человеческой природе. Но за всеми этими превращениями сохранилась одна тревожная черта: способность вампира подчинять себе другого человека, лишая его власти над собственным телом и желаниями. Возможно, именно поэтому вампир до сих пор не исчез из массовой культуры. <span class="questions">Он заставляет нас задаваться вопросом: где заканчивается влечение и начинается опасность? <span class="last-question">И что страшнее — встретить чудовище или обнаружить, что оно нас привлекает?</span></span></p>
@@ -199,6 +292,332 @@
         </div>
       </section>
     </article>
+    <article class="kaiju" aria-labelledby="godzilla">
+      <header class="chapter-plate" data-scene>
+        <img src="assets/images/ginza-1952.webp" width="1600" height="1060" loading="lazy" alt="" data-drift>
+        <h2 id="godzilla">Годзилла</h2>
+        <p>Чудовище, рождённое ядерной эпохой</p>
+        <p class="plate-credit">Гиндза, 1952. Ингер Шульстад / Архив Тронхейма.</p>
+      </header>
+      <section class="feature" aria-labelledby="godzilla-origin">
+        <div class="column">
+          <h3 id="godzilla-origin">Послевоенная Япония</h3>
+          <p data-godzilla>Сегодня Годзилла — один из самых узнаваемых монстров мирового кинематографа. Гигантский ящер разрушает небоскрёбы, сражается с другими чудовищами и периодически спасает человечество от уничтожения. Его изображение можно встретить на игрушках, одежде и рекламных плакатах. Однако за образом фантастического существа скрывается вполне реальная историческая трагедия. Как монстр, олицетворявший ужас перед ядерным оружием, превратился в защитника человечества? И почему спустя десятилетия кинематограф вновь возвращает ему черты разрушительной и неконтролируемой силы?</p>
+          <p data-godzilla>История Годзиллы началась в послевоенной Японии. В августе 1945 года американские атомные бомбардировки Хиросимы и Нагасаки продемонстрировали разрушительные возможности нового оружия. Последствия радиационного облучения, гибель людей и уничтожение целых городов стали частью коллективной травмы японского общества. Однако даже после окончания войны угроза ядерной катастрофы не исчезла.</p>
+          <p data-godzilla>В марте 1954 года Соединённые Штаты провели испытание водородной бомбы на атолле Бикини в Тихом океане. В зоне радиоактивных осадков оказалось японское рыболовецкое судно «Дайго Фукурю-мару», также известное как «Счастливый дракон № 5». Все члены экипажа подверглись радиационному облучению, а один из них впоследствии умер. Инцидент вызвал широкий общественный резонанс в Японии и усилил антиядерные настроения.</p>
+        </div>
+        <div class="feature-inner editorial-diptych">
+          <figure><img data-photo-reveal src="assets/images/nagasaki.webp" width="827" height="529" loading="lazy" alt="Вид с воздуха на кварталы Нагасаки после бомбардировки"><figcaption>Нагасаки, сентябрь 1945 года. Снимок ВМС США. <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Nagasaki,_Japan,_in_September_1945.jpg">Оригинал</a>.</figcaption></figure>
+          <figure><img data-photo-reveal src="assets/images/fukuryu-maru.webp" width="1250" height="1667" loading="lazy" alt="Деревянное рыболовное судно в музейном павильоне"><figcaption>«Дайго Фукурю-мару» в музейном павильоне в Токио. <a href="https://commons.wikimedia.org/wiki/File:Daigo_Fukury%C5%AB_Maru_02.JPG">Оригинал и лицензия</a>.</figcaption></figure>
+        </div>
+      </section>
+      <section class="feature">
+        <div class="column">
+          <p data-godzilla>В том же году режиссёр Исиро Хонда выпустил фильм «Годзилла». По сюжету испытания водородной бомбы пробуждают древнее существо, обитавшее в глубинах океана. Монстр выходит на сушу и разрушает Токио, оставляя после себя пожары, руины и радиоактивное заражение. При создании фильма авторы также вдохновлялись американскими картинами «Кинг-Конг» (1933) и «Чудовище с глубины 20 000 саженей» (1953). Однако японское чудовище приобрело совершенно иное символическое значение.</p>
+          <p data-godzilla>Особенно интересен визуальный образ первого Годзиллы. Его грубая, покрытая глубокими неровностями кожа напоминает келоидные рубцы, остававшиеся на телах жертв атомных бомбардировок. Сцены разрушения Токио, переполненных больниц и страдающих от радиации людей отсылали зрителей к событиям, произошедшим менее чем за десять лет до выхода фильма. Даже главное оружие монстра — атомное дыхание — было непосредственным напоминанием о разрушительной силе ядерной энергии.</p>
+          <p data-godzilla>Важную роль в картине играет и история учёного Дайсукэ Сэридзавы, создавшего устройство, способное уничтожить Годзиллу. Он опасается, что его изобретение может стать новым оружием массового поражения. Таким образом, фильм ставил перед зрителем вопрос об ответственности учёных за собственные открытия и о последствиях технологического прогресса. Настоящая опасность заключалась не столько в существовании чудовища, сколько в способности человека создавать силы, которые он не может контролировать.</p>
+          <p class="figure-note"><a href="https://www.criterion.com/current/posts/6649-reign-of-destruction">Criterion о фильме Хонды и его историческом контексте</a>.</p>
+        </div>
+      </section>
+      <section class="feature" aria-labelledby="scale-title">
+        <div class="feature-inner">
+          <h3 id="scale-title">Годзилла в масштабе</h3>
+          <p class="interactive-intro">Выберите версию из фильма. Статуя Свободы с пьедесталом (около 93 м) и человек (1,75 м) остаются на месте. Фильмы принадлежат разным киновселенным.</p>
+          <figure class="scale-stage" data-scale-stage hidden>
+            <svg viewBox="0 0 720 352" role="img" aria-labelledby="scale-graphic-title scale-graphic-desc">
+              <title id="scale-graphic-title">Высота Годзиллы в сравнении со статуей Свободы и человеком</title>
+              <desc id="scale-graphic-desc">Версия 1954 года, 50 метров.</desc>
+              <path d="M66 318h623M66 255.5h623M66 193h623M66 130.5h623M66 68h623M66 18h623" stroke="#82816c" fill="none" stroke-dasharray="4 6"/>
+              <g fill="#e1dec7" font-size="15" font-family="sans-serif" text-anchor="end">
+                <text x="57" y="323">0 м</text><text x="57" y="260">25</text><text x="57" y="198">50</text><text x="57" y="135">75</text><text x="57" y="73">100</text><text x="57" y="23">120</text>
+              </g>
+              <g transform="translate(174 318) scale(2.5)" fill="#b9b6a2">
+                <path d="M-23 0v-9h8v-7h4v-22h-3v-8h28v8h-3v22h4v7h8V0z"/>
+                <path d="m-11-46 4-24-9-13-1-5 2-1 2 6 10 5 4-4 5 5 6-1-3 15 3 17zm-8-43-2-2 2-2 2 2zM-1-80l-2-3 4 1 1-3 2 3 4-1-2 4z"/>
+              </g>
+              <g transform="translate(420 318)">
+                <g class="kaiju-outline" transform="scale(1.25)" fill="#d7cd89">
+                  <path id="godzilla-profile" d="M-174-6q47 2 82-27l14-17 1-15 9 5 3-17 12 9 8-20 8 13 9-17 7 11 15-16 13-3 20 1 16 6 5 9-18 6 11 5-15 7-6 10 10 8 17 2 3 7-18 1-17-1-5 12 12 17 2 7h-29l-14-23-8 12-5 11h-29l12-29q-25 16-57 21-39 6-68 2z"/>
+                  <path class="dorsal-fin" d="M-83-44l6-32 19 14 8-30 15 15 9-13 13 17-28 34z" fill="#534d35"/>
+                </g>
+              </g>
+              <g transform="translate(658 318) scale(2.5)" fill="#f3e5cd"><g id="human-profile">
+                <circle cy="-1.56" r=".19"/><path d="M-.2-1.34h.4l.12.56-.13.06-.08-.29L.19 0H.03L0-.55-.03 0h-.16l.08-1.01-.08.29-.13-.06z"/>
+              </g></g>
+              <g fill="#eee7d4" font-size="16" font-family="sans-serif" text-anchor="middle">
+                <text x="174" y="343">Статуя Свободы</text><text x="420" y="343">Годзилла</text><text x="644" y="343">Человек</text>
+              </g>
+            </svg>
+            <figcaption>Схематические контуры в едином масштабе. <a href="https://www.nps.gov/stli/learn/historyculture/statue-statistics.htm">Высота статуи по данным NPS</a>.</figcaption>
+          </figure>
+          <div class="panelled" data-editions data-scale aria-label="Версии Годзиллы">
+            <ol class="edition-list">
+              <li><a href="#scale-0">1954</a></li>
+              <li><a href="#scale-1">1984</a></li>
+              <li><a href="#scale-2">1991</a></li>
+              <li><a href="#scale-3">2016</a></li>
+              <li><a href="#scale-4">2019</a></li>
+              <li><a href="#scale-5">2023</a></li>
+            </ol>
+            <section id="scale-0" class="edition edition-copy scale-copy" data-height="50" data-fin="2 0" data-year="1954"><p class="datum">50 м</p><h4>1954 · «Годзилла»</h4><p>В фильме Исиро Хонды фигура возвышается над городской застройкой послевоенного Токио. <a href="https://godzilla.com/blogs/monsterpedia/godzilla-1954-1976">Данные о версии</a>.</p></section>
+            <section id="scale-1" class="edition edition-copy scale-copy" data-height="80" data-fin="5 0" data-year="1984"><p class="datum">80 м</p><h4>1984 · «Возвращение Годзиллы»</h4><p>Фильм открывает новую ветвь истории и возвращает чудовищу роль угрозы. В сюжете сталкиваются интересы Японии и сверхдержав. <a href="https://wikizilla.org/wiki/Godzilla_(Heisei)">Данные о версии</a>.</p></section>
+            <section id="scale-2" class="edition edition-copy scale-copy" data-height="100" data-fin="4 0" data-year="1991"><p class="datum">100 м</p><h4>1991 · «Годзилла против Кинга Гидоры»</h4><p>Внутри серии Хэйсэй образ снова меняется. Фильм связывает размеры чудовища с историей, которую герои пытаются переписать. <a href="https://godzilla.com/blogs/monsterpedia/godzilla-1984-1996">Данные о версии</a>.</p></section>
+            <section id="scale-3" class="edition edition-copy scale-copy" data-height="118.5" data-fin="-5 0" data-year="2016"><p class="datum">118,5 м</p><h4>2016 · «Годзилла: Возрождение»</h4><p>Высота относится к четвёртой форме чудовища. Пока оно меняется, государственные службы пытаются понять, кто вправе принять решение. <a href="https://shin-godzilla.jp/news/news_151210_1.html">Данные фильма</a>.</p></section>
+            <section id="scale-4" class="edition edition-copy scale-copy" data-height="119.8" data-fin="9 0" data-year="2019"><p class="datum">119,8 м</p><h4>2019 · «Годзилла 2: Король монстров»</h4><p>Американская ветвь MonsterVerse. Здесь Годзилла действует как один из титанов, регулирующих равновесие между гигантскими существами. <a href="https://wikizilla.org/wiki/Godzilla_(Monsterverse)">Данные о версии</a>.</p></section>
+            <section id="scale-5" class="edition edition-copy scale-copy" data-height="50.1" data-fin="1 0" data-year="2023"><p class="datum">50,1 м</p><h4>2023 · «Годзилла: Минус один»</h4><p>Отдельная история о людях, пытающихся восстановить жизнь после войны. Масштаб вновь близок к версии 1954 года. <a href="https://godzilla.com/en-gb/blogs/monsterpedia/godzilla-2023">Данные о версии</a>.</p></section>
+          </div>
+        </div>
+      </section>
+      <section class="feature" aria-labelledby="godzilla-change">
+        <div class="column">
+          <h3 id="godzilla-change">Чудовище и защитник</h3>
+          <p data-godzilla>Однако уже в 1960-х годах образ Годзиллы начал меняться. Япония переживала период стремительного экономического роста, восстанавливала промышленность и постепенно становилась одной из ведущих технологических держав мира. Одновременно менялась и аудитория фильмов о гигантских монстрах: всё больше внимания уделялось детям и семейному зрителю.</p>
+          <p data-godzilla>В фильме «Гидора, трёхголовый монстр» 1964 года Годзилла объединяется с другими чудовищами, чтобы противостоять общей угрозе. В последующих картинах он всё чаще выступал в роли защитника Земли, приобретал комические черты и даже обзавёлся приёмным сыном. Существо, некогда олицетворявшее национальную трагедию, постепенно превратилось в популярного героя детских развлечений.</p>
+          <p data-godzilla>В 1984 году создатели франшизы вновь обратились к мрачным истокам персонажа. В фильме «Возвращение Годзиллы» монстр оказался в центре противостояния между Советским Союзом и Соединёнными Штатами. На фоне холодной войны и сохранявшейся угрозы ядерного конфликта Годзилла снова стал воплощением страха перед возможным уничтожением человечества.</p>
+          <p data-godzilla>В XXI веке образ чудовища приобрёл новые значения. В американском фильме «Годзилла» Гарета Эдвардса 2014 года монстр предстаёт древней природной силой, способной восстанавливать нарушенное равновесие. Человечество здесь перестаёт быть хозяином планеты и оказывается лишь частью гораздо более сложной экосистемы. Подобная интерпретация отражает современные тревоги, связанные с экологическими катастрофами и вмешательством человека в природные процессы.</p>
+          <p data-godzilla>Совершенно иначе к персонажу подошли Хидэаки Анно и Синдзи Хигути в фильме «Годзилла: Возрождение» 2016 года. Картина появилась спустя пять лет после землетрясения, цунами и аварии на атомной электростанции «Фукусима-1». Постоянно мутирующее чудовище становится воплощением непредсказуемой катастрофы, а значительная часть фильма посвящена работе государственных органов, бюрократическим процедурам и неспособности властей оперативно реагировать на происходящее. Годзилла здесь олицетворяет не только страх перед радиацией, но и недоверие к институтам, призванным обеспечивать безопасность общества.</p>
+          <p data-godzilla>В 2023 году Такаси Ямадзаки вновь вернул монстра в послевоенную Японию в фильме «Годзилла: Минус один». Главным героем картины становится бывший пилот-камикадзе, испытывающий чувство вины за собственное выживание. Появление Годзиллы заставляет его вновь столкнуться с переживаниями, связанными с войной. Однако на этот раз центральное место в истории занимает не только разрушительная сила ядерного оружия, но и ценность человеческой жизни, преодоление травмы и возможность начать всё заново.</p>
+        </div>
+      </section>
+      <section class="feature" aria-labelledby="nuclear-title">
+        <div class="feature-inner">
+          <h3 id="nuclear-title">История ядерного страха</h3>
+          <div class="history-track">
+            <details open><summary><strong>1945</strong> История · Хиросима и Нагасаки</summary><p>6 и 9 августа США сбрасывают атомные бомбы на японские города. <a href="https://www.nps.gov/articles/000/the-atomic-bombings-of-hiroshima-and-nagasaki.htm">Хронология NPS</a>.</p></details>
+            <details><summary><strong>1954</strong> История · «Дайго Фукурю-мару»</summary><p>Японское рыболовное судно оказывается в зоне радиоактивных осадков после испытания в районе атолла Бикини. <a href="https://www.criterion.com/current/posts/6649-reign-of-destruction">Исторический контекст Criterion</a>.</p></details>
+            <details><summary><strong>1954</strong> Кино · «Годзилла»</summary><p>Открывающая сцена фильма Исиро Хонды напоминает об инциденте с рыболовным судном. <a href="https://www.criterion.com/films/27755-godzilla">Фильм в каталоге Criterion</a>.</p></details>
+            <details><summary><strong>1960–1970-е</strong> Кино · Годзилла становится защитником</summary><p>В «Гидоре, трёхголовом монстре» (1964) Годзилла вступает в союз с другими чудовищами. В дальнейшем защитник Земли становится привычной ролью персонажа.</p></details>
+            <details><summary><strong>1984</strong> Кино · «Возвращение Годзиллы»</summary><p>В новой ветви франшизы монстр снова угрожает Японии. Его появление становится частью конфликта между сверхдержавами.</p></details>
+            <details><summary><strong>2011</strong> История · «Фукусима-1»</summary><p>После землетрясения и цунами 11 марта на станции происходит авария. <a href="https://www.iaea.org/sites/default/files/21/11/fukushima-daiichi-missions-timeline.pdf">Хронология МАГАТЭ</a>.</p></details>
+            <details><summary><strong>2016</strong> Кино · «Годзилла: Возрождение»</summary><p>Фильм предлагает посмотреть на разрушения с точки зрения служб, которым приходится на них отвечать. Эта перспектива позволяет сопоставить фильм с памятью о катастрофе 2011 года.</p></details>
+            <details><summary><strong>2023</strong> Кино · «Годзилла: Минус один»</summary><p>Такаси Ямадзаки возвращается к послевоенной Японии. На первом плане история человека, который пытается жить после пережитой войны.</p></details>
+          </div>
+          <aside class="screen-evolution">
+            <h4>Как менялась роль</h4>
+            <ol>
+              <li><a href="https://www.criterion.com/films/27755-godzilla"><time>1954</time> Чудовище</a></li>
+              <li><a href="https://godzilla.com/blogs/monsterpedia/godzilla-1954-1976"><time>1964</time> Защитник</a></li>
+              <li><a href="https://www.legendary.com/film/godzilla/"><time>2014</time> Природная сила</a></li>
+              <li><a href="https://godzilla.com/blogs/monsterpedia/godzilla-2016-present"><time>2016</time> Катастрофа</a></li>
+              <li><a href="https://godzilla.com/en-gb/blogs/monsterpedia/godzilla-2023"><time>2023</time> Память о войне</a></li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+      <section class="feature godzilla-finale" aria-labelledby="godzilla-finale">
+        <div class="column">
+          <h3 id="godzilla-finale">То, что сильнее нас</h3>
+          <p data-godzilla>За более чем семьдесят лет Годзилла успел побывать воплощением ядерной катастрофы, героем детских фильмов, защитником человечества, символом природной стихии и отражением коллективной травмы. Его образ менялся вместе с общественными представлениями о войне, научном прогрессе и отношениях человека с окружающим миром. Но даже когда кинематограф превращает гигантского ящера в спасителя планеты, в основе этого персонажа остаётся прежний страх: перед силами, превосходящими человеческие возможности. Возможно, именно поэтому Годзилла продолжает оставаться актуальным. Меняются технологии, политические конфликты и причины общественных тревог, но уверенность человека в том, что он способен контролировать окружающий мир, по-прежнему может оказаться иллюзией.</p>
+          <figure class="last-scale">
+            <svg viewBox="0 0 310 140" aria-hidden="true">
+              <path d="M0 126h310" stroke="#82816c"/>
+              <use href="#godzilla-profile" transform="translate(192 126) scale(1.2525)" fill="#b3a873"/>
+              <use href="#human-profile" transform="translate(283 126) scale(2.5)" fill="#f3e5cd"/>
+            </svg>
+            <figcaption>Годзилла в фильме «Минус один» (50,1 м) и человек (1,75 м). Схема.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </article>
+    <article class="undead" aria-labelledby="zombies">
+      <header class="chapter-plate" data-scene>
+        <img src="assets/images/romero-crowd-1968.webp" width="1440" height="1035" loading="lazy" alt="" data-drift>
+        <h2 id="zombies">Зомби</h2>
+        <p>Когда человек перестаёт быть собой</p>
+        <p class="plate-credit">«Ночь живых мертвецов», Джордж Ромеро, 1968</p>
+      </header>
+      <section class="feature" aria-labelledby="zombie-origin">
+        <div class="column">
+          <h3 id="zombie-origin">Кому принадлежит тело</h3>
+          <p>Сегодня зомби легко узнать даже издалека. По пустой улице движется толпа, в которой уже трудно различить отдельных людей. По телевизору ещё могут передавать новости, но очень скоро некому будет вести эфир. Почему современная история о конце цивилизации начинается с образа, который вначале почти ничего общего с апокалипсисом не имел? И откуда взялось представление о человеке, способном двигаться и работать после утраты собственной воли?</p>
+          <p>Один из ответов ведёт на Гаити. В местных преданиях о <i lang="ht">zonbi</i>, связанных с представлениями воду о душе, встречается образ тела, подчинённого чужому приказу. Есть и рассказы о захваченной душе без тела. Воду объединяет религиозные практики и представления, а его роль в истории Гаити выходит далеко за пределы этих сюжетов. Исследователи связывают образ лишённого воли тела с опытом рабства в колониальном Сан-Доминго. Если при жизни человек был вынужден работать на хозяина, то возвращение к той же работе после смерти означало, что у несвободы нет даже последней границы. <a href="https://experts.arizona.edu/en/publications/haitian-origins/">Исследование о гаитянском зонби</a>.</p>
+          <p>В «Белом зомби» Виктора Гальперина (1932) герой Белы Лугоши распоряжается людьми, которые трудятся на сахарной мельнице. Западному зрителю фильм предлагает бояться за приезжую невесту Мадлен, а историю острова оставляет за кадром. Гаити становится местом, где якобы возможно колдовство, угрожающее героям извне. Но в самой запоминающейся сцене фильма страшно от привычности происходящего: люди выполняют работу и даже не оборачиваются, когда один из них падает в механизм. <a href="https://player.bfi.org.uk/subscription/film/watch-white-zombie-1932-online">Фильм в каталоге BFI</a>.</p>
+        </div>
+      </section>
+      <section class="feature" aria-labelledby="zombie-romero">
+        <div class="column">
+          <h3 id="zombie-romero">Когда мертвецы собираются вместе</h3>
+          <p>В «Ночи живых мертвецов» (1968) Джордж Ромеро переносит действие в сельскую Пенсильванию. Ожившим мертвецам больше не нужен хозяин. Они идут на свет, осаждают дом и едят живых. Оставшиеся внутри люди могли бы договориться о защите, но спорят, где укрыться и кто будет принимать решения. Ужас рождается и по другую сторону двери: незнакомцы, оказавшиеся втянутыми в одну беду, не могут выработать общего плана.</p>
+          <p>Фильм вышел в год убийства Мартина Лютера Кинга, на фоне борьбы за гражданские права, расового насилия и протестов против войны во Вьетнаме. Чернокожий герой Бен, которого сыграл Дуэйн Джонс, переживает ночь и утром погибает от выстрела участника вооружённого отряда. Ромеро объяснял выбор актёра тем, что Джонс был лучшим кандидатом на роль. При этом финальные фотографии, на которых тело Бена тащат крюками, допускают прочтение через историю расового насилия в США. Эта связь возникла в восприятии фильма и не требует приписывать режиссёру заранее сформулированный замысел. <a href="https://www.bfi.org.uk/features/night-living-dead-george-romero">Анализ BFI</a>.</p>
+          <p>В «Рассвете мертвецов» (1978) Ромеро помещает выживших в торговый центр. Там есть еда, одежда и витрины, за которыми можно вообразить продолжение прежней жизни. Но туда же идут мертвецы. Один из героев предполагает, что место было важно для них при жизни. Зритель видит повторение знакомого маршрута: вход, переход между этажами, движение вдоль витрин. Сатиру делает убедительной именно это сходство. Кажется, что торговый центр помнит своих посетителей лучше, чем они помнят самих себя. <a href="https://www.criterion.com/current/posts/6426-dead-neighbors-jim-jarmusch-on-george-a-romero">О фильме в Criterion</a>.</p>
+          <p>Съёмки проходили в Monroeville Mall под Питтсбургом. В обычном молле за покупками можно было провести целый день: между магазинами люди встречались, отдыхали и перекусывали. После катастрофы выжившие пользуются той же инфраструктурой и на время возвращают себе прежние привычки. Поэтому насмешка Ромеро задевает и их. Закрыв двери, герои могут решить, кого впускать, но витрины по-прежнему подсказывают им, как проводить время. <a href="https://catalog.afi.com/Catalog/moviedetails/56245">Производственная история AFI</a>.</p>
+        </div>
+        <div class="feature-inner mall-spread">
+          <figure>
+            <img src="assets/images/monroeville-mall.webp" width="960" height="1283" alt="Эскалатор и магазин в Monroeville Mall" loading="lazy" data-photo-reveal><figcaption>Monroeville Mall, где снимали «Рассвет мертвецов». Фото Марти Алига́та, 2009.</figcaption>
+          </figure>
+          <div class="mall-context">
+            <h4>Центр притяжения</h4>
+            <p>У героев Ромеро по соседству с витринами есть место, где можно встретиться, поесть и отдохнуть. Именно такое сочетание торговли и повседневной жизни закладывалось в архитектуру крытых американских моллов.</p>
+            <p><a href="https://www.loc.gov/item/90713122/">Фотография Southdale Center, 1957</a><br><a href="https://commons.wikimedia.org/wiki/File:Original_layout_of_the_Monroeville_Mall_June_1969.jpg">План Monroeville Mall на момент открытия, 1969</a></p>
+          </div>
+        </div>
+      </section>
+      <section class="feature" aria-labelledby="zombie-today">
+        <div class="column">
+          <h3 id="zombie-today">Как быстро исчезает привычный мир</h3>
+          <p>В 2002 году в фильме Дэнни Бойла «28 дней спустя» Джим выходит из больницы и обнаруживает безлюдный Лондон. Здесь заражённые остаются живыми. Они бегут, а изменения происходят за считаные секунды. Когда человек успевает понять, что перед ним знакомый, времени на помощь уже почти нет. Такой зомби меньше похож на вернувшегося из могилы мертвеца и ближе к эпидемическому кошмару, в котором скорость распространения беды лишает общество возможности ответить согласованно. <a href="https://www.bfi.org.uk/film/bd4cc955-a617-5a8b-b164-aed26d582552/28-days-later">Каталог BFI</a>.</p>
+          <p>Сериал The Walking Dead, вышедший в 2010 году, задаёт другой вопрос: что происходит через месяцы и годы после первого потрясения? Группа, в которой можно было укрыться, превращается в сообщество с правилами, наказаниями и врагами. Зомби сохраняют давление снаружи, пока люди решают, кто заслуживает защиты и чем ради неё можно пожертвовать. Некоторые из самых опасных персонажей сериала прекрасно контролируют свои действия. <a href="https://www.amc.com/shows/the-walking-dead--1002293--1002293">Сериал на AMC</a>.</p>
+          <p>В игре The Last of Us (2013) и её телеадаптации (2023) поведением заражённых управляет вымышленная грибковая инфекция. Отправной точкой послужили реальные грибы, способные изменять поведение некоторых насекомых. Показанный в игре и сериале сценарий заражения людей вымышлен. Сюжет позволяет представить, как мало человеческий порядок значит для других организмов, живущих рядом с нами, и как хрупка привычная уверенность в собственной исключительности. <a href="https://blog.playstation.com/2023/01/15/the-last-of-us-premieres-today-on-hbo/">Об игре и сериале</a>.</p>
+          <p>Работник на мельнице, посетитель торгового центра и заражённый на лондонской улице выглядят по-разному. Но каждый из них ещё похож на человека, который мог выбирать, куда идти, за кем следовать и кому доверять. Возможно, поэтому истории о зомби так часто задерживаются на живых. Пока у них остаётся возможность выбирать, им приходится решать, что они считают человеческим в самих себе.</p>
+        </div>
+      </section>
+      <section class="feature crowd-reel" aria-labelledby="zombie-crowd">
+        <div class="feature-inner">
+          <h3 id="zombie-crowd">От личности к толпе</h3>
+          <div class="crowd-scene">
+            <figure class="crowd-stage">
+              <div class="crowd-frame">
+                <img src="assets/images/romero-crowd-1968.webp" width="1440" height="1035" loading="lazy"
+                  alt="Группа мертвецов идёт через поле в фильме Джорджа Ромеро">
+              </div>
+              <figcaption>Промокадр «Ночи живых мертвецов», Джордж Ромеро, 1968.</figcaption>
+            </figure>
+            <div class="crowd-steps">
+              <div data-crowd><h4>Лицо</h4><p>Крупный план удерживает взгляд на одном человеке. Мы успеваем заметить его лицо и позу.</p></div>
+              <div data-crowd><h4>Группа</h4><p>Кадр расширяется. Рядом проступают другие фигуры, все движутся в одну сторону.</p></div>
+              <div data-crowd><h4>Толпа</h4><p>В общем плане взгляд перестаёт искать знакомое лицо. Важнее становится то, что группа движется вместе.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="feature" aria-labelledby="zombie-evolution">
+        <div class="feature-inner">
+          <h3 id="zombie-evolution">Шесть превращений зомби</h3>
+<div class="panelled" data-editions aria-label="Шесть превращений зомби">
+  <ol class="edition-list">
+    <li><a href="#z-ed-0">Гаити</a></li>
+    <li><a href="#z-ed-1">1932</a></li>
+    <li><a href="#z-ed-2">1968</a></li>
+    <li><a href="#z-ed-3">1978</a></li>
+    <li><a href="#z-ed-4">2002</a></li>
+    <li><a href="#z-ed-5">2013</a></li>
+  </ol>
+  <section class="edition edition-spread" id="z-ed-0">
+      <figure><img src="assets/images/haiti-refinery.webp" width="960" height="622" alt="Сахарный завод в долине Кюль-де-Сак" loading="lazy"><figcaption>Сахарный завод HASCO на Гаити, 1974. Фото Ж.-М. Лебигра.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">Гаити</p><h4>Фольклорный зонби</h4><p>В одной из гаитянских традиций образ лишённого воли тела можно связать с памятью о подневольном труде. Этот мотив возвращается, например, в фильме «Дитя зомби» Бертрана Бонелло (2019).</p></div>
+    </section>
+  <section class="edition edition-spread" id="z-ed-1">
+      <figure><img class="is-print" src="assets/images/white-zombie.webp" width="732" height="1108" alt="Плакат фильма с портретом Белы Лугоши" loading="lazy"><figcaption>Плакат фильма «Белый зомби», 1932. Автор неизвестен.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1932</p><h4>Подчинённый человек</h4><p>В «Белом зомби» Виктора Гальперина тела работают по приказу хозяина. Голливуд использует Гаити как экзотическую декорацию.</p></div>
+    </section>
+  <section class="edition edition-spread" id="z-ed-2">
+      <figure><img src="assets/images/romero-crowd-1968.webp" width="1440" height="1035" alt="Группа мертвецов идёт через поле" loading="lazy"><figcaption>Кадр из «Ночи живых мертвецов», Джордж Ромеро, 1968.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1968</p><h4>Оживший мертвец</h4><p>В «Ночи живых мертвецов» Джорджа Ромеро толпе уже не требуется хозяин. Осаждённый дом становится проверкой способности людей действовать сообща.</p></div>
+    </section>
+  <section class="edition edition-spread" id="z-ed-3">
+      <figure><img src="assets/images/monroeville-mall.webp" width="960" height="1283" alt="Эскалатор и магазин в Monroeville Mall" loading="lazy"><figcaption>Monroeville Mall, где снимали «Рассвет мертвецов». Фото Марти Алига́та, 2009.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">1978</p><h4>Безликий потребитель</h4><p>В «Рассвете мертвецов» Ромеро толпа возвращается в торговый центр. Знакомое место и повторяемые жесты допускают сатирическое прочтение.</p></div>
+    </section>
+  <section class="edition edition-spread" id="z-ed-4">
+      <figure><img src="assets/images/london-river-lea.webp" width="1400" height="905" alt="Заброшенный пешеходный мост над рекой Ли" loading="lazy"><figcaption>Заброшенный мост над рекой Ли на востоке Лондона. Фото Джима Осли, 2021.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">2002</p><h4>Заражённый человек</h4><p>В фильме Дэнни Бойла «28 дней спустя» заражённые остаются живыми и быстро двигаются. Темп превращения задаёт темп распада привычного порядка.</p></div>
+    </section>
+  <section class="edition edition-spread" id="z-ed-5">
+      <figure><img src="assets/images/ant-fungus.webp" width="417" height="600" alt="Два ракурса муравья, поражённого грибом, на листе" loading="lazy" class="is-print"><figcaption>Муравей, поражённый грибом Ophiocordyceps. <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004835">Андерсен и соавторы, 2009</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum">2013</p><h4>Организм под властью паразита</h4><p>В игре The Last of Us грибок меняет поведение людей. Мотив возвращается в сериале 2023 года. Заражение людей в этой форме вымышлено.</p></div>
+    </section>
+</div>
+        </div>
+      </section>
+    </article>
+    <section class="feature shared-history" aria-labelledby="chronology">
+      <div class="feature-inner">
+        <h2 id="chronology">Как менялись наши страхи</h2>
+<div class="panelled" data-editions aria-label="Общая хронология">
+  <ol class="edition-list">
+    <li><a href="#cross-ed-0" data-kind="v" aria-label="1897, Вампиры, «Дракула»">1897 <span aria-hidden="true">Вампиры</span></a></li>
+    <li><a href="#cross-ed-1" data-kind="v" aria-label="1922, Вампиры, «Носферату. Симфония ужаса»">1922 <span aria-hidden="true">Вампиры</span></a></li>
+    <li><a href="#cross-ed-2" data-kind="z" aria-label="1932, Зомби, Подчинённый человек">1932 <span aria-hidden="true">Зомби</span></a></li>
+    <li><a href="#cross-ed-3" data-kind="h" aria-label="1945, История, Хиросима и Нагасаки">1945 <span aria-hidden="true">История</span></a></li>
+    <li><a href="#cross-ed-4" data-kind="g" aria-label="1954, Годзилла, «Годзилла»">1954 <span aria-hidden="true">Годзилла</span></a></li>
+    <li><a href="#cross-ed-5" data-kind="z" aria-label="1968, Зомби, Оживший мертвец">1968 <span aria-hidden="true">Зомби</span></a></li>
+    <li><a href="#cross-ed-6" data-kind="z" aria-label="1978, Зомби, Безликий потребитель">1978 <span aria-hidden="true">Зомби</span></a></li>
+    <li><a href="#cross-ed-7" data-kind="g" aria-label="1984, Годзилла, «Возвращение Годзиллы»">1984 <span aria-hidden="true">Годзилла</span></a></li>
+    <li><a href="#cross-ed-8" data-kind="v" aria-label="1992, Вампиры, «Дракула» Копполы">1992 <span aria-hidden="true">Вампиры</span></a></li>
+    <li><a href="#cross-ed-9" data-kind="z" aria-label="2002, Зомби, Заражённый человек">2002 <span aria-hidden="true">Зомби</span></a></li>
+    <li><a href="#cross-ed-10" data-kind="v" aria-label="2008, Вампиры, «Сумерки»">2008 <span aria-hidden="true">Вампиры</span></a></li>
+    <li><a href="#cross-ed-11" data-kind="h" aria-label="2011, История, Авария на «Фукусиме-1»">2011 <span aria-hidden="true">История</span></a></li>
+    <li><a href="#cross-ed-12" data-kind="z" aria-label="2013, Зомби, Организм под властью паразита">2013 <span aria-hidden="true">Зомби</span></a></li>
+    <li><a href="#cross-ed-13" data-kind="g" aria-label="2016, Годзилла, «Годзилла: Возрождение»">2016 <span aria-hidden="true">Годзилла</span></a></li>
+    <li><a href="#cross-ed-14" data-kind="g" aria-label="2023, Годзилла, «Годзилла: Минус один»">2023 <span aria-hidden="true">Годзилла</span></a></li>
+    <li><a href="#cross-ed-15" data-kind="v" aria-label="2024, Вампиры, «Носферату» Эггерса">2024 <span aria-hidden="true">Вампиры</span></a></li>
+  </ol>
+  <section class="edition edition-spread" id="cross-ed-0">
+      <figure><img class="is-print" src="assets/images/03-dracula-1897.webp" width="1158" height="1800" alt="Обложка «Дракулы» с красным заглавием" loading="lazy"><figcaption>Обложка первого издания романа Брэма Стокера, 1897.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="v">1897</p><h3>«Дракула»</h3><p>Стокер придаёт фольклорному кровопийце облик аристократа. Чужак умеет входить в дома и в общество, которое его боится.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-1">
+      <figure><img src="assets/images/06-orlok-doorway.webp" width="640" height="480" alt="Орлок стоит в тёмном дверном проёме" loading="lazy"><figcaption>Макс Шрек в кадре фильма Ф. В. Мурнау, 1922.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="v">1922</p><h3>«Носферату. Симфония ужаса»</h3><p>Худое лицо, когти и жёсткий силуэт Орлока у Мурнау сближают его с ночным животным. Его прибытие в город сопровождает мор.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-2">
+      <figure><img class="is-print" src="assets/images/white-zombie.webp" width="732" height="1108" alt="Плакат фильма с портретом Белы Лугоши" loading="lazy"><figcaption>Плакат фильма «Белый зомби», 1932. Автор неизвестен.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="z">1932</p><h3>Подчинённый человек</h3><p>В «Белом зомби» Виктора Гальперина тела работают по приказу хозяина. Голливуд использует Гаити как экзотическую декорацию.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-3">
+      <figure><img src="assets/images/hiroshima.webp" width="780" height="546" alt="Дым над Хиросимой после атомного взрыва" loading="lazy"><figcaption>Хиросима, 6 августа 1945 года. Архивный снимок.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="h">1945</p><h3>Хиросима и Нагасаки</h3><p>В августе США применяют атомное оружие против двух японских городов. Для истории Годзиллы это часть контекста послевоенной Японии.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-4">
+      <figure><img src="assets/images/ginza-1952.webp" width="1600" height="1060" alt="Улица в торговом районе Гиндза в Токио" loading="lazy"><figcaption>Гиндза, 1952. Ингер Шульстад / Архив Тронхейма.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="g">1954</p><h3>«Годзилла»</h3><p>Исиро Хонда выводит на экран чудовище на фоне общественной тревоги после инцидента с «Дайго Фукурю-мару».</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-5">
+      <figure><img src="assets/images/romero-crowd-1968.webp" width="1440" height="1035" alt="Группа мертвецов идёт через поле" loading="lazy"><figcaption>Кадр из «Ночи живых мертвецов», Джордж Ромеро, 1968.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="z">1968</p><h3>Оживший мертвец</h3><p>В «Ночи живых мертвецов» Джорджа Ромеро толпе уже не требуется хозяин. Осаждённый дом становится проверкой способности людей действовать сообща.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-6">
+      <figure><img src="assets/images/monroeville-mall.webp" width="960" height="1283" alt="Эскалатор и магазин в Monroeville Mall" loading="lazy"><figcaption>Monroeville Mall, где снимали «Рассвет мертвецов». Фото Марти Алига́та, 2009.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="z">1978</p><h3>Безликий потребитель</h3><p>В «Рассвете мертвецов» Ромеро толпа возвращается в торговый центр. Знакомое место и повторяемые жесты допускают сатирическое прочтение.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-7">
+      <figure><img src="assets/images/ginza-1952.webp" width="1600" height="1060" alt="Витрины и прохожие на улице Гиндза" loading="lazy"><figcaption>Токио незадолго до первого фильма. Гиндза, 1952. Ингер Шульстад.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="g">1984</p><h3>«Возвращение Годзиллы»</h3><p>Фильм открывает новую ветвь истории и возвращает чудовищу роль угрозы. В сюжете сталкиваются интересы Японии и сверхдержав.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-8">
+      <figure><img src="assets/images/bran-castle.webp" width="1400" height="1050" alt="Замок Бран над лесистым склоном" loading="lazy"><figcaption>Замок Бран в Трансильвании, фото Кристиана Бортеша, 2007. <a href="https://www.youtube.com/watch?v=CjgwUB1CXek">Трейлер фильма Копполы</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="v">1992</p><h3>«Дракула» Копполы</h3><p>История утраты и любви даёт герою прошлое и мотив. Костюм становится частью этого превращения: князь в доспехах и лондонский щёголь принадлежат одной истории.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-9">
+      <figure><img src="assets/images/london-river-lea.webp" width="1400" height="905" alt="Заброшенный пешеходный мост над рекой Ли" loading="lazy"><figcaption>Заброшенный мост над рекой Ли на востоке Лондона. Фото Джима Осли, 2021.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="z">2002</p><h3>Заражённый человек</h3><p>В фильме Дэнни Бойла «28 дней спустя» заражённые остаются живыми и быстро двигаются. Темп превращения задаёт темп распада привычного порядка.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-10">
+      <figure><img src="assets/images/hoh-forest.webp" width="1400" height="933" alt="Мшистые стволы и папоротники в лесу Хо" loading="lazy"><figcaption>Лес Хо на полуострове Олимпик, штат Вашингтон. Фото stevehfung, 2019. <a href="https://www.youtube.com/watch?v=uxjNDE2fMjI">Трейлер фильма</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="v">2008</p><h3>«Сумерки»</h3><p>Эдвард Каллен входит в мир школьного романа. Его самоконтроль позволяет истории удерживать рядом угрозу и влечение.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-11">
+      <figure><img src="assets/images/fukushima-2011.webp" width="1095" height="612" alt="Комплекс АЭС Фукусима-1 на спутниковом снимке" loading="lazy"><figcaption>АЭС «Фукусима-1», 16 марта 2011 года. Спутниковый снимок DigitalGlobe.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="h">2011</p><h3>Авария на «Фукусиме-1»</h3><p>11 марта после землетрясения и цунами происходит авария на атомной станции. Тема реакции властей позднее возникает в фильме «Годзилла: Возрождение».</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-12">
+      <figure><img src="assets/images/ant-fungus.webp" width="417" height="600" alt="Два ракурса муравья, поражённого грибом, на листе" loading="lazy" class="is-print"><figcaption>Муравей, поражённый грибом Ophiocordyceps. <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0004835">Андерсен и соавторы, 2009</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="z">2013</p><h3>Организм под властью паразита</h3><p>В игре The Last of Us грибок меняет поведение людей. Мотив возвращается в сериале 2023 года. Заражение людей в этой форме вымышлено.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-13">
+      <figure><img src="assets/images/fukushima-2011.webp" width="1095" height="612" alt="Комплекс АЭС Фукусима-1 на спутниковом снимке" loading="lazy"><figcaption>АЭС «Фукусима-1», 16 марта 2011 года. Спутниковый снимок DigitalGlobe.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="g">2016</p><h3>«Годзилла: Возрождение»</h3><p>Цифра относится к последней форме чудовища в фильме. Пока оно меняется, государственные службы пытаются понять, кто вправе принять решение.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-14">
+      <figure><img src="assets/images/nagasaki.webp" width="827" height="529" alt="Вид на Нагасаки с воздуха спустя несколько недель после бомбардировки" loading="lazy"><figcaption>Послевоенная Япония. Нагасаки, сентябрь 1945 года. ВМС США.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="g">2023</p><h3>«Годзилла: Минус один»</h3><p>Отдельная история о людях, пытающихся восстановить жизнь после войны. Масштаб вновь близок к версии 1954 года.</p></div>
+    </section>
+  <section class="edition edition-spread" id="cross-ed-15">
+      <figure><img src="assets/images/pernstejn.webp" width="960" height="720" alt="Каменная крепость Пернштейн в Чехии" loading="lazy"><figcaption>Пернштейн, одна из локаций «Носферату» Эггерса. Фото Андрея Романенко, 2018. <a href="https://filmcommission.gov.cz/en/film/nosferatu/">Локации фильма</a>.</figcaption></figure>
+      <div class="edition-copy"><p class="datum" data-kind="v">2024</p><h3>«Носферату» Эггерса</h3><p>Тяжёлая одежда, усы и разлагающееся лицо Орлока отсылают к образу давно умершего вельможи. Фильм снова придаёт фольклорному ужасу телесность.</p></div>
+    </section>
+</div>
+      </div>
+    </section>
+    <section class="epilogue" aria-labelledby="conclusion">
+      <div class="column">
+        <h2 id="conclusion">За пределами экрана</h2>
+        <p>Стокер впускает чужака в дом. Хонда показывает город, оказавшийся перед последствиями ядерной эпохи. У Ромеро дом ещё можно запереть, но внутри остаются люди, которым предстоит решить, кому они готовы доверять.</p>
+        <p>Кино даёт этим тревогам лицо, голос или походку. Благодаря этому о них можно говорить после того, как в зале зажёгся свет. Один и тот же монстр возвращается через десятилетия и попадает в мир, где зрители уже задают ему другие вопросы.</p>
+        <p class="last-line">Меняются эпохи, меняются наши страхи. Вместе с ними меняются и чудовища.</p>
+      </div>
+    </section>
   </main>
 
   <dialog class="archive-viewer" id="calmet-viewer" aria-labelledby="calmet-title">
@@ -214,11 +633,54 @@
     </nav>
   </dialog>
 
-  <footer class="credits">
+  <footer class="credits" id="sources">
+    <div class="column">
+      <h2>Источники и фильмография</h2>
+      <details class="sources" open>
+        <summary>История, исследования и данные</summary>
+        <ul class="source-list">
+          <li>Гаитянский воду и история зонби. <a href="https://festival.si.edu/articles/2004/vodou">Smithsonian Folklife</a>, <a href="https://experts.arizona.edu/en/publications/haitian-origins/">University of Arizona</a>, <a href="https://www.jstor.org/stable/j.ctv33b9q9c">The Zombie in Contemporary French Caribbean Fiction</a>.</li>
+          <li>Хиросима, Нагасаки и Фукусима. <a href="https://www.nps.gov/articles/000/the-atomic-bombings-of-hiroshima-and-nagasaki.htm">Историческая хронология NPS</a>, <a href="https://www.iaea.org/sites/default/files/21/11/fukushima-daiichi-missions-timeline.pdf">Хронология МАГАТЭ</a>.</li>
+          <li>Данные по Годзилле. <a href="https://godzilla.com/blogs/monsterpedia/godzilla-1954-1976">Toho, Сёва</a>, <a href="https://godzilla.com/blogs/monsterpedia/godzilla-1984-1996">Toho, Хэйсэй</a>, <a href="https://godzilla.com/en-gb/blogs/monsterpedia/godzilla-2023">Toho, «Минус один»</a>, <a href="https://shin-godzilla.jp/news/news_151210_1.html">производственные данные «Годзиллы: Возрождение»</a>, <a href="https://wikizilla.org/wiki/Godzilla_(Monsterverse)">версия MonsterVerse</a>.</li>
+          <li>История торговых центров. <a href="https://guides.loc.gov/this-month-in-business-history/october/opening-minnesota-southdale-center">Библиотека Конгресса США</a>.</li>
+        </ul>
+      </details>
+      <details class="sources">
+        <summary>Фильмография и материалы о кино</summary>
+        <ul class="source-list">
+          <li>Вампир на экране. Мурнау (1922), Браунинг (1931), Херцог (1979), Коппола (1992), Хардвик (2008), Эггерс (2024). <a href="https://www.bfi.org.uk/sight-and-sound/features/my-instinct-not-show-monster-robert-eggers-nosferatu">Интервью с Робертом Эггерсом</a>.</li>
+          <li>Японская серия Годзиллы. Исиро Хонда (1954, 1964), Кодзи Хасимото (1984), Кадзуки Омори (1991), Хидэаки Анно и Синдзи Хигути (2016), Такаси Ямадзаки (2023). Американская серия. Гарет Эдвардс (2014), Майкл Догерти (2019). <a href="https://www.criterion.com/current/posts/6649-reign-of-destruction">Criterion об истории японских фильмов</a>.</li>
+          <li>«Белый зомби» (1932), «Ночь живых мертвецов» (1968), «Рассвет мертвецов» (1978), «28 дней спустя» (2002). <a href="https://www.bfi.org.uk/lists/10-great-zombie-films">BFI о зомби в кино</a>, <a href="https://www.loc.gov/item/91783945/">«Ночь живых мертвецов» в Библиотеке Конгресса</a>.</li>
+          <li>The Walking Dead (с 2010 года), The Last of Us (игра 2013 года и сериал с 2023 года). <a href="https://www.amc.com/shows/the-walking-dead--1002293--1002293">AMC</a>, <a href="https://blog.playstation.com/2023/01/15/the-last-of-us-premieres-today-on-hbo/">PlayStation</a>.</li>
+        </ul>
+      </details>
+      <details class="sources" id="archive-montage">
+        <summary>Новые архивные материалы и иллюстрации</summary>
+        <ul class="source-list">
+          <li>Гиндза, Токио, 1952. Ингер Шульстад / Муниципальный архив Тронхейма, Tor.H49.B01.B1111. Изображение уменьшено, на обложке кадрировано и затонировано. <a href="https://commons.wikimedia.org/wiki/File:Ginza_shoppingdistrikt_i_Tokyo_(1952)_(16027036492).jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+          <li>«Белый зомби», плакат 1932 года, автор неизвестен. Общественное достояние в США. <a href="https://commons.wikimedia.org/wiki/File:White_Zombie_Poster.jpg">Карточка оригинала</a>.</li>
+          <li>«Ночь живых мертвецов», кадр 1968 года. Джордж Ромеро / Image Ten. Общественное достояние в США. <a href="https://commons.wikimedia.org/wiki/File:Zombies_NightoftheLivingDead.jpg">Карточка оригинала</a>.</li>
+          <li>Хиросима, 6 августа 1945 года. Архивный снимок ВВС армии США, общественное достояние в США. <a href="https://commons.wikimedia.org/wiki/File:Hiroshima_aftermath.jpg">Карточка оригинала</a>.</li>
+          <li>Нагасаки, сентябрь 1945 года. ВМС США, общественное достояние в США. <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Nagasaki,_Japan,_in_September_1945.jpg">Карточка оригинала</a>.</li>
+          <li>«Дайго Фукурю-мару» в музейной экспозиции, 1 июля 2007 года. Снимок Carpkazu, уменьшен и преобразован в WebP. <a href="https://commons.wikimedia.org/wiki/File:Daigo_Fukury%C5%AB_Maru_02.JPG">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+          <li>Масштабная диаграмма использует условные контуры.</li>
+          <li>Дополнительные фотографии приведены в WebP. Часть снимков уменьшена или кадрирована при показе.</li>
+          <li>Улица Ауде-Делфт, Michiel1972, 2010. <a href="https://commons.wikimedia.org/wiki/File:RM12035_Delft_-_Oude_Delft_201.jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+          <li>Замок Бран, Cristian Bortes, 2007. <a href="https://commons.wikimedia.org/wiki/File:Bran_Castle_(Dracula%27s_Castle).jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+          <li>Лес Хо, stevehfung, 2019. <a href="https://commons.wikimedia.org/wiki/File:Mossy_Forest_(Olympic_National_Park).jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</li>
+          <li>Замок Пернштейн, Андрей Романенко, 2018. <a href="https://commons.wikimedia.org/wiki/File:Pern%C5%A1tejn_Castle.jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+          <li>Завод HASCO, JM Lebigre, 1974. <a href="https://commons.wikimedia.org/wiki/File:JMLeb_1974_Haiti_Culdesac_13.jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+          <li>Эскалатор Monroeville Mall, Marty Aligata, 2009. <a href="https://commons.wikimedia.org/wiki/File:Monroeville_Mall_Escalator,_Monroeville,_PA_-_February_2009.jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+          <li>Мост над рекой Ли, Jim Osley / Geograph, 2021. <a href="https://commons.wikimedia.org/wiki/File:River_Lea_,_derelict_pedestrian_bridge_-_geograph.org.uk_-_6774275.jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</li>
+          <li>Муравей с грибом Ophiocordyceps, Sandra B. Andersen и соавторы, илл. 1, 2009. <a href="https://doi.org/10.1371/journal.pone.0004835.g001">Оригинал</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>.</li>
+          <li>«Фукусима-1» со спутника, DigitalGlobe, 16 марта 2011 года. <a href="https://commons.wikimedia.org/wiki/File:Fukushima_I_by_Digital_Globe_crop.jpg">Оригинал</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+        </ul>
+      </details>
+    </div>
     <details class="sources column">
       <summary>Фото, иллюстрации и кадры</summary>
       <ul>
-        <li>Обложка и иллюстрация с руками созданы в ImageGen. Звук коридора синтезирован для лонгрида.</li>
+        <li>Иллюстрация с руками создана в ImageGen. Звук коридора синтезирован для проекта.</li>
         <li><a href="https://commons.wikimedia.org/wiki/File:Calmet_-_Trait%C3%A9_sur_les_apparitions_des_esprits,_tome_1,_1751.djvu?page=9">Титульный лист трактата Кальме</a>, BnF / Gallica.</li>
         <li><a href="https://commons.wikimedia.org/wiki/File:Dracula-First-Edition-1897_(cropped).jpg">Обложка «Дракулы»</a>, British Library Board.</li>
         <li><a href="https://commons.wikimedia.org/wiki/File:Vlad_Tepes_002.jpg">Портрет Влада Цепеша</a>, неизвестный художник, XVI век, собрание замка Амбрас.</li>
@@ -277,6 +739,11 @@
           option.setAttribute("aria-pressed", isSelected);
           document.getElementById(option.getAttribute("aria-controls")).hidden = !isSelected;
         }
+        if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+          const nextFrame = document.getElementById(choice.getAttribute("aria-controls"));
+          nextFrame.getAnimations().forEach(animation => animation.cancel());
+          nextFrame.animate([{opacity: .25}, {opacity: 1}], {duration: 320, easing: "ease-out"});
+        }
       });
     }
 
@@ -295,7 +762,6 @@
     }
 
     const motionPreference = matchMedia("(prefers-reduced-motion: no-preference)");
-    const coverArt = document.querySelector(".cover-art");
     const romanceImage = document.querySelector(".romance-image");
     const shadowStage = document.querySelector(".shadow-stage");
     let motionFrame = 0;
@@ -308,20 +774,13 @@
       motionFrame = 0;
       if (!motionPreference.matches) return;
 
-      const cover = coverArt.getBoundingClientRect();
       const curtain = romanceImage.getBoundingClientRect();
       const stage = shadowStage.getBoundingClientRect();
-      const light = clampProgress(-cover.top / (cover.height * .8));
       const curtainPass = clampProgress((innerHeight - curtain.top) / (innerHeight + curtain.height));
       const shadowStart = innerHeight * .9;
       const shadowTravel = Math.min(innerHeight * .34, stage.height * .85);
       const shadow = clampProgress((shadowStart - stage.top) / shadowTravel);
 
-      coverArt.style.setProperty("--light-x", `${light * 64}px`);
-      coverArt.style.setProperty("--light-y", `${light * -21}px`);
-      coverArt.style.setProperty("--light-opacity", .76 - light * .28);
-      coverArt.style.setProperty("--camera-shift", `${light * 38}px`);
-      coverArt.style.setProperty("--camera-scale", 1.02 + light * .1);
       romanceImage.style.setProperty("--curtain-drift", `${(curtainPass - .5) * 28}px`);
       shadowStage.style.setProperty("--stairs-opacity", 1 - shadow);
     }
