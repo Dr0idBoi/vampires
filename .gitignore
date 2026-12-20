@@ -1,0 +1,9 @@
+.work/
+dist/
+node_modules/
+.taste-skill/
+
+
+# Local originals contain private chat metadata
+/vamps.txt
+/godzilla.txt
