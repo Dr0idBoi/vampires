@@ -1085,3 +1085,206 @@ img:where([width]) {
       linear-gradient(0deg, #0004, #000 63%);
   }
 }
+.home main {
+  display: block;
+  padding: 0;
+}
+.jacket {
+  padding: 0 var(--pad) 4svh;
+  min-height: calc(100svh - clamp(78px, 11svh, 125px));
+  display: grid;
+  grid-template-rows: 1fr auto;
+}
+.headline {
+  padding: 2svh 0 4svh;
+}
+.headline h1 {
+  font-size: min(9vw, 13svh);
+}
+.headline .lead {
+  max-width: min(44vw, 760px);
+  font-size: clamp(16px, 1.22vw, 22px);
+  line-height: 1.48;
+  text-wrap: pretty;
+  margin-top: 1.35em;
+}
+.portrait {
+  width: min(46vw, 73svh);
+}
+.to-map {
+  display: inline-block;
+  padding: 13px 0 5px;
+  color: #ff6550;
+  font-weight: 600;
+}
+#atlas {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 5vw var(--pad);
+  text-align: center;
+  --accent: #a22414;
+}
+#atlas > p {
+  margin: 1em 0;
+}
+.land {
+  position: relative;
+  aspect-ratio: 360/150;
+  background: url(land.svg) center/contain no-repeat;
+  margin: 6vw auto 0;
+}
+.land svg {
+  width: 100%;
+  display: block;
+}
+.pin {
+  position: absolute;
+  display: grid;
+  justify-items: center;
+  transform: translate(-50%, -40%);
+  font: 700 clamp(18px, 2.1vw, 42px)/1.15 oswald;
+  text-transform: uppercase;
+  text-shadow: 0 0 5px var(--paper);
+}
+.pin small {
+  font: 400 clamp(13px, 1.05vw, 20px)/1.6 golos-text;
+  text-transform: none;
+}
+.pin i {
+  width: clamp(62px, 8vw, 150px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ff4936 url(monsters.webp) 0 0/200% 200%;
+  margin-bottom: 6px;
+  box-shadow: 0 0 0 3px var(--paper);
+}
+.pin:hover i,
+.pin:focus-visible i {
+  background-color: white;
+  box-shadow: 0 0 0 4px var(--red);
+}
+.vamp {
+  left: 63%;
+  top: 9%;
+}
+.god {
+  left: 86%;
+  top: 61%;
+}
+.god i {
+  background-position: 100% 0;
+}
+.dead {
+  left: 22%;
+  top: 64%;
+}
+.dead i {
+  background-position: 0 100%;
+}
+.frank {
+  left: 39%;
+  top: 12%;
+}
+.frank i {
+  background-color: #ccc4ad;
+  background-position: 100% 100%;
+}
+#future h2 {
+  font-size: clamp(26px, 7vw, 68px);
+}
+#future p {
+  margin: 1em auto;
+}
+#future a,
+.index p a {
+  text-decoration: underline;
+}
+@media (max-width: 999px) {
+  .jacket {
+    display: block;
+    min-height: 0;
+  }
+  .bill {
+    display: block;
+    min-height: 0;
+  }
+  .portrait {
+    top: 0;
+    transform: none;
+    width: min(58vw, 470px);
+  }
+  .headline {
+    padding-top: min(28vw, 250px);
+  }
+  .headline h1 {
+    font-size: 12vw;
+    text-shadow: 0 2px 9px black;
+  }
+  .headline .lead {
+    max-width: 100%;
+    font-size: 17px;
+  }
+  .land {
+    margin-top: 110px;
+    margin-bottom: 85px;
+  }
+  .pin {
+    font-size: clamp(16px, 3vw, 24px);
+  }
+  .pin small {
+    font-size: 12px;
+  }
+  .frank {
+    left: 33%;
+    top: 0;
+    transform: translate(-50%, -83%);
+  }
+  .vamp {
+    left: 68%;
+    top: 0;
+    transform: translate(-50%, -83%);
+  }
+  .dead,
+  .god {
+    top: 77%;
+    transform: translate(-50%, -18%);
+  }
+  .god {
+    left: 83%;
+  }
+  #atlas {
+    padding-block: 48px;
+  }
+}
+@media (max-width: 700px) {
+  .portrait {
+    width: 84vw;
+  }
+  .headline {
+    padding-top: 56vw;
+  }
+  .headline h1 {
+    font-size: 16vw;
+  }
+  .headline .lead {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  #future {
+    padding-top: 60px;
+  }
+}
+@media (max-width: 999px) {
+  .headline {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .headline .lead {
+    order: 1;
+    margin-top: 12px;
+  }
+  .to-map {
+    padding: 14px 0;
+  }
+}

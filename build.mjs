@@ -63,20 +63,33 @@ function page(slug, title, desc, body) {
 <body class="${slug || "home"}"><header><a class="brand" href="${base}" aria-label="Анатомия страха, главная"><img src="${base}eye.svg" width="56" height="38" alt=""><span>${home ? "Мультимедийный<br>спецпроект" : project}</span></a>
 <nav>${home ? '<button data-open="about">О проекте</button>' : '<button data-open="menu"><i></i>Главы</button>'}<a href="${sources}">Источники${arrow}</a></nav></header>
 <main>${body}</main>
-<dialog id="about" aria-label="О проекте"><button class="close" aria-label="Закрыть">×</button><h2>О проекте</h2><p>${intro}</p><nav>${links}</nav></dialog>
+<dialog id="about" aria-label="О проекте"><button class="close" aria-label="Закрыть">×</button><h2>О проекте</h2><p>«Анатомия страха» — мультимедийный журналистский проект о монстрах массовой культуры. На примере вампиров, Годзиллы и зомби мы исследуем, как исторические события и общественные тревоги меняли образы чудовищ в фольклоре, литературе и кино.</p><p>В каждой главе авторский текст сопровождают архивные фотографии, иллюстрации и фрагменты фильмов.</p><nav>${links}</nav></dialog>
 <dialog id="zoom"><button class="close" aria-label="Закрыть">×</button></dialog>
 <dialog id="menu" aria-label="Главы"><button class="close" aria-label="Закрыть">×</button><nav>${links}<a href="${base}">На главную</a></nav></dialog>
 </body></html>`,
   );
 }
+const atlas = `<section id="atlas" aria-labelledby="map-title">
+<h2 id="map-title">Карта монстров</h2>
+<p>Выберите силуэт, чтобы открыть историю.</p>
+<div class="land">
+<svg viewBox="0 0 360 150" aria-hidden="true"><path d="M108 66L80 95 M186 39L141 18 M205 39L226 15 M320 49L310 91" stroke="currentColor" stroke-width=".6"/><g fill="#c22b1e"><circle cx="108" cy="66" r="2"/><circle cx="186" cy="39" r="2"/><circle cx="205" cy="39" r="2"/><circle cx="320" cy="49" r="2"/></g></svg>
+<a class="pin vamp" href="${base}vampires/"><i></i>Вампиры<small>Трансильвания</small></a>
+<a class="pin god" href="${base}godzilla/"><i></i>Годзилла<small>Токио</small></a>
+<a class="pin dead" href="${base}zombies/"><i></i>Зомби<small>Гаити</small></a>
+<button class="pin frank" data-open="future"><i></i>Франкенштейн<small>Женева</small></button>
+</div>
+<dialog id="future" aria-label="Франкенштейн"><button class="close" aria-label="Закрыть">×</button><h2>Франкенштейн</h2><p>Глава в разработке</p><p>Летом 1816 года на берегу Женевского озера Мэри Шелли придумала историю учёного, который сумел оживить своё создание.</p><a href="https://www.unige.ch/formcont/promotions/geneve-interrogations/frankenstein-genevois">Женевский университет ↗</a></dialog>
+</section>`;
 const desc =
   "Как человечество создавало чудовищ и почему они менялись вместе с нами";
 page(
   "",
   project,
   desc,
-  `<div class="bill"><div class="portrait">${image("cover", "Иллюстрация. Вампир на фоне красной луны", true)}</div><div class="headline"><h1>Анатомия<br>страха</h1><p>${typeset(desc)}</p></div></div>
-<nav class="contents" aria-label="Выберите главу">${stories.map((s, i) => `<a href="${base + s.slug}/">${image(s.thumb, "", true)}<small>${number(i)}</small><b>${s.name}</b>${arrow}</a>`).join("")}</nav>`,
+  `<div class="jacket"><div class="bill"><div class="portrait">${image("cover", "Иллюстрация. Вампир на фоне красной луны", true)}</div><div class="headline"><h1>Анатомия<br>страха</h1><p class="lead">${intro}</p><a class="to-map" href="#atlas">Карта монстров ↓</a></div></div>
+<nav class="contents" aria-label="Выберите главу">${stories.map((s, i) => `<a href="${base + s.slug}/">${image(s.thumb, "", true)}<small>${number(i)}</small><b>${s.name}</b>${arrow}</a>`).join("")}</nav></div>
+${atlas}`,
 );
 function scene(line) {
   const [spec, caption] = line.split("|");
@@ -160,7 +173,7 @@ page(
   "Источники",
   "Библиография, фильмография, авторство и права на материалы спецпроекта «Анатомия страха».",
   `<div class="index"><h1>Источники</h1>
-<p>В основе проекта лежат авторские тексты «Вампиры» и «Годзилла», предоставленные для этой публикации. Вступление взято из первого материала. Редактура, глава «Зомби» и подбор иллюстраций выполнены с помощью ИИ. Портрет вампира на главной создан в OpenAI ImageGen в 2026 году.</p>
+<p>В основе проекта лежат авторские тексты «Вампиры» и «Годзилла», предоставленные для этой публикации. Вступление взято из первого материала. Редактура, глава «Зомби» и подбор иллюстраций выполнены с помощью ИИ. Портрет вампира и силуэты на карте созданы с помощью OpenAI ImageGen в 2026 году. Силуэты основаны на кадрах с Орлоком, Годзиллой и мертвецами Ромеро. Контуры суши взяты из открытого набора <a href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/">Natural Earth</a>.</p>
 <nav>${stories.map((s) => `<a href="#${s.slug}">${s.name}</a>`).join("")}</nav>
 <p>Ссылки на Wikimedia Commons ведут к описаниям оригиналов и сведениям о правах. Статус общественного достояния указан по данным архива для США и может отличаться в других странах. Изображения уменьшены, переведены в WebP и местами кадрированы. Для материалов Creative Commons сохранены исходные лицензии. Видео смонтированы без звука.</p>
 ${bibliography}<h3>Официальные трейлеры на YouTube</h3><ul>${Object.values(
