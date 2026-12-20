@@ -88,8 +88,9 @@ page(
   project,
   desc,
   `<div class="jacket"><div class="bill"><div class="portrait">${image("cover", "Иллюстрация. Вампир на фоне красной луны", true)}</div><div class="headline"><h1>Анатомия<br>страха</h1><p class="lead">${intro}</p><a class="to-map" href="#atlas">Карта монстров ↓</a></div></div>
-<nav class="contents" aria-label="Выберите главу">${stories.map((s, i) => `<a href="${base + s.slug}/">${image(s.thumb, "", true)}<small>${number(i)}</small><b>${s.name}</b>${arrow}</a>`).join("")}</nav></div>
-${atlas}`,
+</div>
+${atlas}
+<nav class="contents" aria-label="Выберите главу">${stories.map((s, i) => `<a href="${base + s.slug}/">${image(s.thumb, "", true)}<small>${number(i)}</small><b>${s.name}</b>${arrow}</a>`).join("")}</nav>`,
 );
 function scene(line) {
   const [spec, caption] = line.split("|");

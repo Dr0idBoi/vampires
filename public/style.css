@@ -1091,9 +1091,11 @@ img:where([width]) {
 }
 .jacket {
   padding: 0 var(--pad) 4svh;
-  min-height: calc(100svh - clamp(78px, 11svh, 125px));
+  min-height: calc(86svh - clamp(78px, 11svh, 125px));
   display: grid;
-  grid-template-rows: 1fr auto;
+}
+.home .contents {
+  padding: 4svh var(--pad);
 }
 .headline {
   padding: 2svh 0 4svh;
